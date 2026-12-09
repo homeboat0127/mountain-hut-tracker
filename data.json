@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 06:10",
+  "updated_at": "2026-12-09 15:23",
   "closures": [
     {
       "start": "2026-11-19",
@@ -56,12 +56,6 @@
     }
   ],
   "lottery": [
-    {
-      "stay_date": "2027-01-09",
-      "draw_date": "2026-12-09",
-      "draw_start": "15:00",
-      "draw_end": "16:00"
-    },
     {
       "stay_date": "2027-01-10",
       "draw_date": "2026-12-10",
@@ -247,6 +241,12 @@
       "draw_date": "2027-01-11",
       "draw_start": "09:00",
       "draw_end": "10:00"
+    },
+    {
+      "stay_date": "2027-02-10",
+      "draw_date": "2027-01-11",
+      "draw_start": "12:00",
+      "draw_end": "13:00"
     }
   ],
   "lottery_scope": [
@@ -351,9 +351,9 @@
             "date": "2026-12-14",
             "status": "餘額",
             "avail": 84,
-            "queue": 4,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 12
+            "approved": 16
           },
           {
             "date": "2026-12-15",
@@ -366,8 +366,8 @@
           {
             "date": "2026-12-16",
             "status": "餘額",
-            "avail": 87,
-            "queue": 0,
+            "avail": 85,
+            "queue": 2,
             "reviewing": 0,
             "approved": 13
           },
@@ -390,26 +390,26 @@
           {
             "date": "2026-12-19",
             "status": "餘額",
-            "avail": 33,
+            "avail": 26,
             "queue": 0,
             "reviewing": 9,
-            "approved": 58
+            "approved": 65
           },
           {
             "date": "2026-12-20",
             "status": "餘額",
-            "avail": 74,
-            "queue": 0,
+            "avail": 70,
+            "queue": 2,
             "reviewing": 0,
-            "approved": 26
+            "approved": 28
           },
           {
             "date": "2026-12-21",
             "status": "餘額",
-            "avail": 88,
+            "avail": 86,
             "queue": 2,
             "reviewing": 0,
-            "approved": 10
+            "approved": 12
           },
           {
             "date": "2026-12-22",
@@ -422,10 +422,10 @@
           {
             "date": "2026-12-23",
             "status": "餘額",
-            "avail": 91,
+            "avail": 83,
             "queue": 0,
             "reviewing": 0,
-            "approved": 9
+            "approved": 17
           },
           {
             "date": "2026-12-24",
@@ -438,26 +438,26 @@
           {
             "date": "2026-12-25",
             "status": "餘額",
-            "avail": 25,
-            "queue": 18,
+            "avail": 22,
+            "queue": 16,
             "reviewing": 0,
-            "approved": 57
+            "approved": 62
           },
           {
             "date": "2026-12-26",
             "status": "餘額",
-            "avail": 40,
-            "queue": 5,
+            "avail": 42,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 55
+            "approved": 58
           },
           {
             "date": "2026-12-27",
             "status": "餘額",
-            "avail": 61,
+            "avail": 59,
             "queue": 0,
             "reviewing": 0,
-            "approved": 39
+            "approved": 41
           },
           {
             "date": "2026-12-28",
@@ -479,9 +479,9 @@
             "date": "2026-12-30",
             "status": "餘額",
             "avail": 92,
-            "queue": 8,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 0
+            "approved": 8
           },
           {
             "date": "2026-12-31",
@@ -504,10 +504,10 @@
           {
             "date": "2026-12-14",
             "status": "餘額",
-            "avail": 10,
-            "queue": 2,
+            "avail": 9,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 48
+            "approved": 51
           },
           {
             "date": "2026-12-15",
@@ -520,10 +520,10 @@
           {
             "date": "2026-12-16",
             "status": "餘額",
-            "avail": 36,
+            "avail": 33,
             "queue": 0,
             "reviewing": 0,
-            "approved": 24
+            "approved": 27
           },
           {
             "date": "2026-12-17",
@@ -536,34 +536,34 @@
           {
             "date": "2026-12-18",
             "status": "餘額",
-            "avail": 18,
-            "queue": 4,
+            "avail": 15,
+            "queue": 2,
             "reviewing": 0,
-            "approved": 38
+            "approved": 43
           },
           {
             "date": "2026-12-19",
-            "status": "額滿",
-            "avail": 0,
-            "queue": 24,
+            "status": "餘額",
+            "avail": 1,
+            "queue": 23,
             "reviewing": 3,
-            "approved": 57
+            "approved": 56
           },
           {
             "date": "2026-12-20",
             "status": "餘額",
             "avail": 2,
-            "queue": 25,
+            "queue": 23,
             "reviewing": 0,
-            "approved": 56
+            "approved": 58
           },
           {
             "date": "2026-12-21",
             "status": "餘額",
-            "avail": 26,
+            "avail": 25,
             "queue": 0,
             "reviewing": 0,
-            "approved": 34
+            "approved": 35
           },
           {
             "date": "2026-12-22",
@@ -601,7 +601,7 @@
             "date": "2026-12-26",
             "status": "餘額",
             "avail": 4,
-            "queue": 39,
+            "queue": 45,
             "reviewing": 1,
             "approved": 55
           },
@@ -640,10 +640,10 @@
           {
             "date": "2026-12-31",
             "status": "餘額",
-            "avail": 41,
+            "avail": 40,
             "queue": 2,
             "reviewing": 0,
-            "approved": 17
+            "approved": 18
           }
         ]
       },
@@ -658,10 +658,10 @@
           {
             "date": "2026-12-14",
             "status": "餘額",
-            "avail": 76,
-            "queue": 0,
+            "avail": 67,
+            "queue": 8,
             "reviewing": 0,
-            "approved": 24
+            "approved": 25
           },
           {
             "date": "2026-12-15",
@@ -747,7 +747,7 @@
             "date": "2026-12-25",
             "status": "餘額",
             "avail": 1,
-            "queue": 12,
+            "queue": 13,
             "reviewing": 0,
             "approved": 99
           },
@@ -755,7 +755,7 @@
             "date": "2026-12-26",
             "status": "餘額",
             "avail": 9,
-            "queue": 97,
+            "queue": 98,
             "reviewing": 0,
             "approved": 79
           },
@@ -770,10 +770,10 @@
           {
             "date": "2026-12-28",
             "status": "餘額",
-            "avail": 73,
+            "avail": 70,
             "queue": 0,
             "reviewing": 0,
-            "approved": 27
+            "approved": 30
           },
           {
             "date": "2026-12-29",
@@ -967,9 +967,9 @@
             "date": "2026-12-14",
             "status": "餘額",
             "avail": 98,
-            "queue": 2,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 0
+            "approved": 2
           },
           {
             "date": "2026-12-15",
@@ -1063,9 +1063,9 @@
             "date": "2026-12-26",
             "status": "餘額",
             "avail": 71,
-            "queue": 12,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 17
+            "approved": 29
           },
           {
             "date": "2026-12-27",
@@ -1175,22 +1175,11 @@
       "note": "奇萊主北線與奇萊連峰線為(共同承載量)(114年7月1日起不分平假日，統一開放40人)。自109年2月21日零時起免辦入山許可證。",
       "days": [
         {
-          "date": "2026-12-14",
-          "fields": {
-            "候補中": 6,
-            "待審查": 0,
-            "已通過": 40
-          },
-          "closed": false,
-          "note": null
-        },
-        {
           "date": "2026-12-15",
           "fields": {
-            "餘額": 1,
             "候補中": 0,
-            "待審查": 3,
-            "已通過": 36
+            "待審查": 1,
+            "已通過": 39
           },
           "closed": false,
           "note": null
@@ -1198,7 +1187,7 @@
         {
           "date": "2026-12-16",
           "fields": {
-            "候補中": 5,
+            "候補中": 6,
             "待審查": 1,
             "已通過": 39
           },
@@ -1229,9 +1218,9 @@
           "date": "2026-12-19",
           "fields": {
             "餘額": 1,
-            "候補中": 5,
-            "待審查": 1,
-            "已通過": 38
+            "候補中": 4,
+            "待審查": 0,
+            "已通過": 39
           },
           "closed": false,
           "note": null
@@ -1241,8 +1230,8 @@
           "fields": {
             "餘額": 1,
             "候補中": 17,
-            "待審查": 6,
-            "已通過": 33
+            "待審查": 4,
+            "已通過": 35
           },
           "closed": false,
           "note": null
@@ -1262,8 +1251,8 @@
           "fields": {
             "餘額": 6,
             "候補中": 0,
-            "待審查": 6,
-            "已通過": 28
+            "待審查": 0,
+            "已通過": 34
           },
           "closed": false,
           "note": null
@@ -1291,9 +1280,9 @@
         {
           "date": "2026-12-25",
           "fields": {
-            "候補中": 12,
-            "待審查": 2,
-            "已通過": 38
+            "候補中": 16,
+            "待審查": 0,
+            "已通過": 40
           },
           "closed": false,
           "note": null
@@ -1311,7 +1300,7 @@
         {
           "date": "2026-12-27",
           "fields": {
-            "候補中": 10,
+            "候補中": 8,
             "待審查": 0,
             "已通過": 40
           },
@@ -1332,8 +1321,8 @@
           "date": "2026-12-29",
           "fields": {
             "候補中": 0,
-            "待審查": 6,
-            "已通過": 34
+            "待審查": 0,
+            "已通過": 40
           },
           "closed": false,
           "note": null
@@ -1352,7 +1341,7 @@
           "date": "2026-12-31",
           "fields": {
             "餘額": 1,
-            "候補中": 6,
+            "候補中": 7,
             "待審查": 0,
             "已通過": 39
           },
@@ -1374,22 +1363,11 @@
       "note": "奇萊主北線與奇萊連峰線為(共同承載量)(114年7月1日起不分平假日，統一開放40人)。自109年2月21日零時起免辦入山許可證。",
       "days": [
         {
-          "date": "2026-12-14",
-          "fields": {
-            "候補中": 6,
-            "待審查": 0,
-            "已通過": 40
-          },
-          "closed": false,
-          "note": null
-        },
-        {
           "date": "2026-12-15",
           "fields": {
-            "餘額": 1,
             "候補中": 0,
-            "待審查": 3,
-            "已通過": 36
+            "待審查": 1,
+            "已通過": 39
           },
           "closed": false,
           "note": null
@@ -1397,7 +1375,7 @@
         {
           "date": "2026-12-16",
           "fields": {
-            "候補中": 5,
+            "候補中": 6,
             "待審查": 1,
             "已通過": 39
           },
@@ -1428,9 +1406,9 @@
           "date": "2026-12-19",
           "fields": {
             "餘額": 1,
-            "候補中": 5,
-            "待審查": 1,
-            "已通過": 38
+            "候補中": 4,
+            "待審查": 0,
+            "已通過": 39
           },
           "closed": false,
           "note": null
@@ -1440,8 +1418,8 @@
           "fields": {
             "餘額": 1,
             "候補中": 17,
-            "待審查": 6,
-            "已通過": 33
+            "待審查": 4,
+            "已通過": 35
           },
           "closed": false,
           "note": null
@@ -1461,8 +1439,8 @@
           "fields": {
             "餘額": 6,
             "候補中": 0,
-            "待審查": 6,
-            "已通過": 28
+            "待審查": 0,
+            "已通過": 34
           },
           "closed": false,
           "note": null
@@ -1490,9 +1468,9 @@
         {
           "date": "2026-12-25",
           "fields": {
-            "候補中": 12,
-            "待審查": 2,
-            "已通過": 38
+            "候補中": 16,
+            "待審查": 0,
+            "已通過": 40
           },
           "closed": false,
           "note": null
@@ -1510,7 +1488,7 @@
         {
           "date": "2026-12-27",
           "fields": {
-            "候補中": 10,
+            "候補中": 8,
             "待審查": 0,
             "已通過": 40
           },
@@ -1531,8 +1509,8 @@
           "date": "2026-12-29",
           "fields": {
             "候補中": 0,
-            "待審查": 6,
-            "已通過": 34
+            "待審查": 0,
+            "已通過": 40
           },
           "closed": false,
           "note": null
@@ -1551,7 +1529,7 @@
           "date": "2026-12-31",
           "fields": {
             "餘額": 1,
-            "候補中": 6,
+            "候補中": 7,
             "待審查": 0,
             "已通過": 39
           },
@@ -1572,17 +1550,6 @@
       "unlimited": false,
       "note": "自109年2月21日零時起免辦入山許可證。 *研海林道9K工寮已近損毀、不建議入住，為安全考量，敬請山友自備宿營裝備因應。",
       "days": [
-        {
-          "date": "2026-12-14",
-          "fields": {
-            "餘額": 35,
-            "候補中": 0,
-            "待審查": 1,
-            "已通過": 0
-          },
-          "closed": false,
-          "note": null
-        },
         {
           "date": "2026-12-15",
           "fields": {
@@ -1630,9 +1597,9 @@
         {
           "date": "2026-12-19",
           "fields": {
-            "餘額": 35,
+            "餘額": 33,
             "候補中": 0,
-            "待審查": 0,
+            "待審查": 2,
             "已通過": 1
           },
           "closed": false,
@@ -1641,9 +1608,9 @@
         {
           "date": "2026-12-20",
           "fields": {
-            "餘額": 36,
+            "餘額": 31,
             "候補中": 0,
-            "待審查": 0,
+            "待審查": 5,
             "已通過": 0
           },
           "closed": false,
@@ -1764,8 +1731,8 @@
           "fields": {
             "餘額": 25,
             "候補中": 0,
-            "待審查": 4,
-            "已通過": 7
+            "待審查": 0,
+            "已通過": 11
           },
           "closed": false,
           "note": null
@@ -1785,23 +1752,12 @@
       "note": "若要進入南華山及天池山莊周邊等路線，由於該區域不在太魯閣範圍，無需申請入園證。",
       "days": [
         {
-          "date": "2026-12-14",
-          "fields": {
-            "餘額": 18,
-            "候補中": 0,
-            "待審查": 4,
-            "已通過": 66
-          },
-          "closed": false,
-          "note": null
-        },
-        {
           "date": "2026-12-15",
           "fields": {
             "餘額": 79,
             "候補中": 0,
-            "待審查": 5,
-            "已通過": 4
+            "待審查": 0,
+            "已通過": 9
           },
           "closed": false,
           "note": null
@@ -1809,9 +1765,9 @@
         {
           "date": "2026-12-16",
           "fields": {
-            "餘額": 77,
+            "餘額": 75,
             "候補中": 0,
-            "待審查": 0,
+            "待審查": 2,
             "已通過": 11
           },
           "closed": false,
@@ -1833,8 +1789,8 @@
           "fields": {
             "餘額": 59,
             "候補中": 0,
-            "待審查": 18,
-            "已通過": 11
+            "待審查": 9,
+            "已通過": 20
           },
           "closed": false,
           "note": null
@@ -1842,10 +1798,10 @@
         {
           "date": "2026-12-19",
           "fields": {
-            "餘額": 172,
+            "餘額": 171,
             "候補中": 0,
-            "待審查": 4,
-            "已通過": 50
+            "待審查": 1,
+            "已通過": 54
           },
           "closed": false,
           "note": null
@@ -1855,8 +1811,8 @@
           "fields": {
             "餘額": 144,
             "候補中": 0,
-            "待審查": 38,
-            "已通過": 44
+            "待審查": 31,
+            "已通過": 51
           },
           "closed": false,
           "note": null
@@ -1866,8 +1822,8 @@
           "fields": {
             "餘額": 65,
             "候補中": 0,
-            "待審查": 13,
-            "已通過": 10
+            "待審查": 12,
+            "已通過": 11
           },
           "closed": false,
           "note": null
@@ -1877,8 +1833,8 @@
           "fields": {
             "餘額": 68,
             "候補中": 0,
-            "待審查": 9,
-            "已通過": 11
+            "待審查": 2,
+            "已通過": 18
           },
           "closed": false,
           "note": null
@@ -1888,8 +1844,8 @@
           "fields": {
             "餘額": 82,
             "候補中": 0,
-            "待審查": 4,
-            "已通過": 2
+            "待審查": 0,
+            "已通過": 6
           },
           "closed": false,
           "note": null
@@ -1899,8 +1855,8 @@
           "fields": {
             "餘額": 80,
             "候補中": 0,
-            "待審查": 8,
-            "已通過": 0
+            "待審查": 3,
+            "已通過": 5
           },
           "closed": false,
           "note": null
@@ -1910,8 +1866,8 @@
           "fields": {
             "餘額": 193,
             "候補中": 0,
-            "待審查": 7,
-            "已通過": 26
+            "待審查": 6,
+            "已通過": 27
           },
           "closed": false,
           "note": null
@@ -1919,10 +1875,10 @@
         {
           "date": "2026-12-26",
           "fields": {
-            "餘額": 138,
+            "餘額": 137,
             "候補中": 0,
-            "待審查": 31,
-            "已通過": 57
+            "待審查": 18,
+            "已通過": 71
           },
           "closed": false,
           "note": null
@@ -1930,10 +1886,10 @@
         {
           "date": "2026-12-27",
           "fields": {
-            "餘額": 196,
+            "餘額": 187,
             "候補中": 0,
-            "待審查": 20,
-            "已通過": 10
+            "待審查": 13,
+            "已通過": 26
           },
           "closed": false,
           "note": null
@@ -1943,8 +1899,8 @@
           "fields": {
             "餘額": 53,
             "候補中": 0,
-            "待審查": 24,
-            "已通過": 11
+            "待審查": 18,
+            "已通過": 17
           },
           "closed": false,
           "note": null
@@ -1954,8 +1910,8 @@
           "fields": {
             "餘額": 80,
             "候補中": 0,
-            "待審查": 2,
-            "已通過": 6
+            "待審查": 0,
+            "已通過": 8
           },
           "closed": false,
           "note": null
@@ -1976,8 +1932,8 @@
           "fields": {
             "餘額": 80,
             "候補中": 0,
-            "待審查": 8,
-            "已通過": 0
+            "待審查": 0,
+            "已通過": 8
           },
           "closed": false,
           "note": null
@@ -1996,16 +1952,6 @@
       "unlimited": false,
       "note": "*錐麓古道每日開放時間為上午7點進入至下午5點前出登山口，東進東出3.1k原路往返，請於每日上午10點前於錐麓古道售票口查核報到，逾時將不開放進入。 *錐麓古道行經斷崖該路段請快速通過勿逗留。 *錐麓古道不須申請入山證。",
       "days": [
-        {
-          "date": "2026-12-10",
-          "fields": {
-            "候補中": 0,
-            "待審查": 0,
-            "已通過": 0
-          },
-          "closed": false,
-          "note": null
-        },
         {
           "date": "2026-12-11",
           "fields": {
@@ -2231,17 +2177,6 @@
       "note": "凡申請南湖大山路線需辦理【警政署入山證】。 警政署入山申辦系統。 https://nv2.npa.gov.tw/NM107-604Client/nV01A01Q_01_Action.do?mode=query&method=doList 本路線114年7月1日起不分平假日，統一開放60人。",
       "days": [
         {
-          "date": "2026-12-14",
-          "fields": {
-            "餘額": 57,
-            "候補中": 0,
-            "待審查": 0,
-            "已通過": 3
-          },
-          "closed": false,
-          "note": null
-        },
-        {
           "date": "2026-12-15",
           "fields": {
             "餘額": 54,
@@ -2277,10 +2212,10 @@
         {
           "date": "2026-12-18",
           "fields": {
-            "餘額": 36,
+            "餘額": 37,
             "候補中": 0,
-            "待審查": 1,
-            "已通過": 23
+            "待審查": 2,
+            "已通過": 21
           },
           "closed": false,
           "note": null
@@ -2321,10 +2256,10 @@
         {
           "date": "2026-12-22",
           "fields": {
-            "餘額": 59,
+            "餘額": 58,
             "候補中": 0,
             "待審查": 0,
-            "已通過": 1
+            "已通過": 2
           },
           "closed": false,
           "note": null
@@ -2353,9 +2288,10 @@
         {
           "date": "2026-12-25",
           "fields": {
-            "候補中": 2,
+            "餘額": 1,
+            "候補中": 4,
             "待審查": 0,
-            "已通過": 60
+            "已通過": 59
           },
           "closed": false,
           "note": null
@@ -2374,10 +2310,10 @@
         {
           "date": "2026-12-27",
           "fields": {
-            "餘額": 53,
+            "餘額": 52,
             "候補中": 0,
             "待審查": 2,
-            "已通過": 5
+            "已通過": 6
           },
           "closed": false,
           "note": null
@@ -2418,8 +2354,9 @@
         {
           "date": "2026-12-31",
           "fields": {
-            "候補中": 5,
-            "待審查": 2,
+            "餘額": 1,
+            "候補中": 6,
+            "待審查": 1,
             "已通過": 58
           },
           "closed": false,
@@ -2439,17 +2376,6 @@
       "unlimited": false,
       "note": "凡申請南湖中央尖 (北一段線)經過(審馬陣山、南湖北山)等路線需辦理【警政署入山證】。 警政署入山申辦系統。 https://nv2.npa.gov.tw/NM107-604Client/nV01A01Q_01_Action.do?mode=query&method=doList",
       "days": [
-        {
-          "date": "2026-12-14",
-          "fields": {
-            "餘額": 6,
-            "候補中": 0,
-            "待審查": 0,
-            "已通過": 14
-          },
-          "closed": false,
-          "note": null
-        },
         {
           "date": "2026-12-15",
           "fields": {
@@ -2508,10 +2434,10 @@
         {
           "date": "2026-12-20",
           "fields": {
-            "餘額": 16,
+            "餘額": 20,
             "候補中": 0,
             "待審查": 0,
-            "已通過": 4
+            "已通過": 0
           },
           "closed": false,
           "note": null
@@ -2521,8 +2447,8 @@
           "fields": {
             "餘額": 17,
             "候補中": 0,
-            "待審查": 1,
-            "已通過": 2
+            "待審查": 0,
+            "已通過": 3
           },
           "closed": false,
           "note": null
@@ -2563,7 +2489,7 @@
         {
           "date": "2026-12-25",
           "fields": {
-            "候補中": 1,
+            "候補中": 2,
             "待審查": 0,
             "已通過": 20
           },
@@ -2584,10 +2510,10 @@
         {
           "date": "2026-12-27",
           "fields": {
-            "餘額": 14,
+            "餘額": 18,
             "候補中": 0,
             "待審查": 0,
-            "已通過": 6
+            "已通過": 2
           },
           "closed": false,
           "note": null
@@ -2650,17 +2576,6 @@
       "note": "*請詳閱「北二段路標規劃及施作紀錄表」、「攀登北二段無明西峰至無明山路段注意事項」，並隨時注意天候及路段落石危崖風險。 https://hike.taiwan.gov.tw/news_6.aspx?search=yes&org=105e956f-d8da-49f7-a9b7-3aefdda88a12",
       "days": [
         {
-          "date": "2026-12-14",
-          "fields": {
-            "餘額": 21,
-            "候補中": 0,
-            "待審查": 0,
-            "已通過": 3
-          },
-          "closed": false,
-          "note": null
-        },
-        {
           "date": "2026-12-15",
           "fields": {
             "餘額": 18,
@@ -2708,8 +2623,8 @@
           "fields": {
             "餘額": 22,
             "候補中": 0,
-            "待審查": 2,
-            "已通過": 0
+            "待審查": 0,
+            "已通過": 2
           },
           "closed": false,
           "note": null
@@ -2784,8 +2699,8 @@
           "fields": {
             "餘額": 5,
             "候補中": 0,
-            "待審查": 1,
-            "已通過": 18
+            "待審查": 0,
+            "已通過": 19
           },
           "closed": false,
           "note": null
@@ -2837,10 +2752,10 @@
         {
           "date": "2026-12-31",
           "fields": {
-            "餘額": 19,
+            "餘額": 14,
             "候補中": 0,
             "待審查": 0,
-            "已通過": 5
+            "已通過": 10
           },
           "closed": false,
           "note": null
@@ -2859,17 +2774,6 @@
       "unlimited": false,
       "note": "*請詳閱「北二段路標規劃及施作紀錄表」、「攀登北二段無明西峰至無明山路段注意事項」，並隨時注意天候及路段落石危崖風險。 https://hike.taiwan.gov.tw/news_6.aspx?search=yes&org=105e956f-d8da-49f7-a9b7-3aefdda88a12",
       "days": [
-        {
-          "date": "2026-12-14",
-          "fields": {
-            "餘額": 24,
-            "候補中": 0,
-            "待審查": 0,
-            "已通過": 0
-          },
-          "closed": false,
-          "note": null
-        },
         {
           "date": "2026-12-15",
           "fields": {
@@ -3071,17 +2975,6 @@
       "unlimited": false,
       "note": "*請詳閱「北二段路標規劃及施作紀錄表」、「攀登北二段無明西峰至無明山路段注意事項」，並隨時注意天候及路段落石危崖風險。 https://hike.taiwan.gov.tw/news_6.aspx?search=yes&org=105e956f-d8da-49f7-a9b7-3aefdda88a12",
       "days": [
-        {
-          "date": "2026-12-14",
-          "fields": {
-            "餘額": 24,
-            "候補中": 0,
-            "待審查": 0,
-            "已通過": 0
-          },
-          "closed": false,
-          "note": null
-        },
         {
           "date": "2026-12-15",
           "fields": {
@@ -3414,22 +3307,11 @@
       "note": null,
       "days": [
         {
-          "date": "2026-12-14",
-          "fields": {
-            "候補中": 6,
-            "待審查": 0,
-            "已通過": 40
-          },
-          "closed": false,
-          "note": null
-        },
-        {
           "date": "2026-12-15",
           "fields": {
-            "餘額": 1,
             "候補中": 0,
-            "待審查": 3,
-            "已通過": 36
+            "待審查": 1,
+            "已通過": 39
           },
           "closed": false,
           "note": null
@@ -3437,7 +3319,7 @@
         {
           "date": "2026-12-16",
           "fields": {
-            "候補中": 5,
+            "候補中": 6,
             "待審查": 1,
             "已通過": 39
           },
@@ -3468,9 +3350,9 @@
           "date": "2026-12-19",
           "fields": {
             "餘額": 1,
-            "候補中": 5,
-            "待審查": 1,
-            "已通過": 38
+            "候補中": 4,
+            "待審查": 0,
+            "已通過": 39
           },
           "closed": false,
           "note": null
@@ -3480,8 +3362,8 @@
           "fields": {
             "餘額": 1,
             "候補中": 17,
-            "待審查": 6,
-            "已通過": 33
+            "待審查": 4,
+            "已通過": 35
           },
           "closed": false,
           "note": null
@@ -3501,8 +3383,8 @@
           "fields": {
             "餘額": 6,
             "候補中": 0,
-            "待審查": 6,
-            "已通過": 28
+            "待審查": 0,
+            "已通過": 34
           },
           "closed": false,
           "note": null
@@ -3530,9 +3412,9 @@
         {
           "date": "2026-12-25",
           "fields": {
-            "候補中": 12,
-            "待審查": 2,
-            "已通過": 38
+            "候補中": 16,
+            "待審查": 0,
+            "已通過": 40
           },
           "closed": false,
           "note": null
@@ -3550,7 +3432,7 @@
         {
           "date": "2026-12-27",
           "fields": {
-            "候補中": 10,
+            "候補中": 8,
             "待審查": 0,
             "已通過": 40
           },
@@ -3571,8 +3453,8 @@
           "date": "2026-12-29",
           "fields": {
             "候補中": 0,
-            "待審查": 6,
-            "已通過": 34
+            "待審查": 0,
+            "已通過": 40
           },
           "closed": false,
           "note": null
@@ -3591,7 +3473,7 @@
           "date": "2026-12-31",
           "fields": {
             "餘額": 1,
-            "候補中": 6,
+            "候補中": 7,
             "待審查": 0,
             "已通過": 39
           },
@@ -3612,17 +3494,6 @@
       "unlimited": false,
       "note": null,
       "days": [
-        {
-          "date": "2026-12-14",
-          "fields": {
-            "餘額": 30,
-            "候補中": 0,
-            "待審查": 0,
-            "已通過": 0
-          },
-          "closed": false,
-          "note": null
-        },
         {
           "date": "2026-12-15",
           "fields": {
@@ -3672,8 +3543,8 @@
           "fields": {
             "餘額": 28,
             "候補中": 0,
-            "待審查": 1,
-            "已通過": 1
+            "待審查": 0,
+            "已通過": 2
           },
           "closed": false,
           "note": null
@@ -3831,7 +3702,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 5,
-            "待系統排定": 0
+            "待系統排定": 2
           },
           "closed": false,
           "note": null
@@ -3852,9 +3723,9 @@
           "date": "2026-12-16",
           "fields": {
             "餘額": 152,
-            "待處理": 2,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 6,
+            "已通過": 8,
             "待系統排定": 0
           },
           "closed": false,
@@ -3876,9 +3747,9 @@
           "date": "2026-12-18",
           "fields": {
             "餘額": 151,
-            "待處理": 3,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 6,
+            "已通過": 9,
             "待系統排定": 0
           },
           "closed": false,
@@ -3888,9 +3759,9 @@
           "date": "2026-12-19",
           "fields": {
             "餘額": 127,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 32,
+            "已通過": 33,
             "待系統排定": 0
           },
           "closed": false,
@@ -3911,11 +3782,11 @@
         {
           "date": "2026-12-21",
           "fields": {
-            "餘額": 152,
-            "待處理": 2,
+            "餘額": 154,
+            "待處理": 0,
             "補件": 0,
             "已通過": 6,
-            "待系統排定": 0
+            "待系統排定": 1
           },
           "closed": false,
           "note": null
@@ -3939,7 +3810,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 0,
-            "待系統排定": 0
+            "待系統排定": 5
           },
           "closed": false,
           "note": null
@@ -3948,9 +3819,9 @@
           "date": "2026-12-24",
           "fields": {
             "餘額": 153,
-            "待處理": 2,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 5,
+            "已通過": 7,
             "待系統排定": 0
           },
           "closed": false,
@@ -3963,7 +3834,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 12,
-            "待系統排定": 0
+            "待系統排定": 2
           },
           "closed": false,
           "note": null
@@ -3972,10 +3843,10 @@
           "date": "2026-12-26",
           "fields": {
             "餘額": 85,
-            "待處理": 2,
-            "補件": 0,
+            "待處理": 0,
+            "補件": 2,
             "已通過": 73,
-            "待系統排定": 0
+            "待系統排定": 1
           },
           "closed": false,
           "note": null
@@ -4118,10 +3989,10 @@
           "date": "2026-12-19",
           "fields": {
             "餘額": 188,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 11,
-            "待系統排定": 0
+            "已通過": 12,
+            "待系統排定": 1
           },
           "closed": false,
           "note": null
@@ -4130,9 +4001,9 @@
           "date": "2026-12-20",
           "fields": {
             "餘額": 178,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 21,
+            "已通過": 22,
             "待系統排定": 0
           },
           "closed": false,
@@ -4190,10 +4061,10 @@
           "date": "2026-12-25",
           "fields": {
             "餘額": 185,
-            "待處理": 2,
-            "補件": 0,
+            "待處理": 0,
+            "補件": 2,
             "已通過": 13,
-            "待系統排定": 0
+            "待系統排定": 2
           },
           "closed": false,
           "note": null
@@ -4202,9 +4073,9 @@
           "date": "2026-12-26",
           "fields": {
             "餘額": 160,
-            "待處理": 3,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 37,
+            "已通過": 40,
             "待系統排定": 0
           },
           "closed": false,
@@ -4226,10 +4097,10 @@
           "date": "2026-12-28",
           "fields": {
             "餘額": 198,
-            "待處理": 2,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 0,
-            "待系統排定": 0
+            "已通過": 2,
+            "待系統排定": 1
           },
           "closed": false,
           "note": null
@@ -4262,9 +4133,9 @@
           "date": "2026-12-31",
           "fields": {
             "餘額": 192,
-            "待處理": 6,
-            "補件": 0,
-            "已通過": 2,
+            "待處理": 0,
+            "補件": 2,
+            "已通過": 6,
             "待系統排定": 0
           },
           "closed": false,
@@ -4435,7 +4306,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 1,
-            "待系統排定": 0
+            "待系統排定": 1
           },
           "closed": false,
           "note": null
@@ -4578,10 +4449,10 @@
           "date": "2026-12-19",
           "fields": {
             "餘額": 95,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 4,
-            "待系統排定": 0
+            "已通過": 5,
+            "待系統排定": 6
           },
           "closed": false,
           "note": null
@@ -4638,9 +4509,9 @@
           "date": "2026-12-24",
           "fields": {
             "餘額": 98,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 1,
+            "已通過": 2,
             "待系統排定": 0
           },
           "closed": false,
@@ -4751,7 +4622,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 0,
-            "待系統排定": 0
+            "待系統排定": 2
           },
           "closed": false,
           "note": null
@@ -5439,12 +5310,12 @@
         {
           "date": "2026-12-14",
           "status": "餘額",
-          "bed_avail": 14,
+          "bed_avail": 15,
           "tent_avail": 0,
           "queue": 0,
           "reviewing": 13,
-          "approved": 109,
-          "total_bed_used": 122,
+          "approved": 108,
+          "total_bed_used": 121,
           "total_tent_used": 0,
           "note": null
         },
@@ -5463,12 +5334,12 @@
         {
           "date": "2026-12-16",
           "status": "餘額",
-          "bed_avail": 12,
+          "bed_avail": 10,
           "tent_avail": 0,
-          "queue": 1,
-          "reviewing": 22,
+          "queue": 0,
+          "reviewing": 24,
           "approved": 102,
-          "total_bed_used": 124,
+          "total_bed_used": 126,
           "total_tent_used": 0,
           "note": null
         },
@@ -5511,12 +5382,12 @@
         {
           "date": "2026-12-20",
           "status": "餘額",
-          "bed_avail": 9,
+          "bed_avail": 4,
           "tent_avail": 0,
-          "queue": 2,
-          "reviewing": 16,
+          "queue": 0,
+          "reviewing": 21,
           "approved": 111,
-          "total_bed_used": 127,
+          "total_bed_used": 132,
           "total_tent_used": 0,
           "note": null
         },
@@ -5525,7 +5396,7 @@
           "status": "餘額",
           "bed_avail": 98,
           "tent_avail": 0,
-          "queue": 0,
+          "queue": 2,
           "reviewing": 13,
           "approved": 25,
           "total_bed_used": 38,
@@ -5535,12 +5406,12 @@
         {
           "date": "2026-12-22",
           "status": "餘額",
-          "bed_avail": 95,
+          "bed_avail": 94,
           "tent_avail": 0,
-          "queue": 1,
-          "reviewing": 13,
+          "queue": 0,
+          "reviewing": 14,
           "approved": 28,
-          "total_bed_used": 41,
+          "total_bed_used": 42,
           "total_tent_used": 0,
           "note": null
         },
@@ -5559,12 +5430,12 @@
         {
           "date": "2026-12-24",
           "status": "餘額",
-          "bed_avail": 38,
+          "bed_avail": 39,
           "tent_avail": 0,
           "queue": 0,
           "reviewing": 13,
-          "approved": 85,
-          "total_bed_used": 98,
+          "approved": 84,
+          "total_bed_used": 97,
           "total_tent_used": 0,
           "note": null
         },
@@ -5573,7 +5444,7 @@
           "status": "額滿",
           "bed_avail": 0,
           "tent_avail": 0,
-          "queue": 30,
+          "queue": 28,
           "reviewing": 4,
           "approved": 130,
           "total_bed_used": 136,
@@ -5595,12 +5466,12 @@
         {
           "date": "2026-12-27",
           "status": "餘額",
-          "bed_avail": 29,
+          "bed_avail": 27,
           "tent_avail": 0,
           "queue": 0,
-          "reviewing": 12,
+          "reviewing": 14,
           "approved": 95,
-          "total_bed_used": 107,
+          "total_bed_used": 109,
           "total_tent_used": 0,
           "note": null
         },
@@ -5622,8 +5493,8 @@
           "bed_avail": 30,
           "tent_avail": 0,
           "queue": 0,
-          "reviewing": 19,
-          "approved": 87,
+          "reviewing": 18,
+          "approved": 88,
           "total_bed_used": 106,
           "total_tent_used": 0,
           "note": null
@@ -5646,7 +5517,7 @@
           "bed_avail": 0,
           "tent_avail": 0,
           "queue": 50,
-          "reviewing": 118,
+          "reviewing": 114,
           "approved": 17,
           "total_bed_used": 136,
           "total_tent_used": 0,
@@ -5787,24 +5658,24 @@
           "date": "2026-12-24",
           "status": "餘額",
           "bed_avail": 0,
-          "tent_avail": 1,
+          "tent_avail": 2,
           "queue": 0,
           "reviewing": 0,
-          "approved": 23,
+          "approved": 22,
           "total_bed_used": 15,
-          "total_tent_used": 8,
+          "total_tent_used": 7,
           "note": null
         },
         {
           "date": "2026-12-25",
-          "status": "額滿",
+          "status": "餘額",
           "bed_avail": 0,
-          "tent_avail": 0,
+          "tent_avail": 1,
           "queue": 7,
           "reviewing": 0,
-          "approved": 24,
+          "approved": 23,
           "total_bed_used": 15,
-          "total_tent_used": 9,
+          "total_tent_used": 8,
           "note": null
         },
         {
@@ -5825,8 +5696,8 @@
           "bed_avail": 2,
           "tent_avail": 9,
           "queue": 0,
-          "reviewing": 2,
-          "approved": 11,
+          "reviewing": 1,
+          "approved": 12,
           "total_bed_used": 13,
           "total_tent_used": 0,
           "note": null
@@ -5837,8 +5708,8 @@
           "bed_avail": 0,
           "tent_avail": 6,
           "queue": 0,
-          "reviewing": 8,
-          "approved": 10,
+          "reviewing": 7,
+          "approved": 11,
           "total_bed_used": 15,
           "total_tent_used": 3,
           "note": null
@@ -5849,8 +5720,8 @@
           "bed_avail": 4,
           "tent_avail": 9,
           "queue": 0,
-          "reviewing": 1,
-          "approved": 10,
+          "reviewing": 0,
+          "approved": 11,
           "total_bed_used": 11,
           "total_tent_used": 0,
           "note": null
@@ -5861,8 +5732,8 @@
           "bed_avail": 2,
           "tent_avail": 9,
           "queue": 0,
-          "reviewing": 2,
-          "approved": 11,
+          "reviewing": 1,
+          "approved": 12,
           "total_bed_used": 13,
           "total_tent_used": 0,
           "note": null
@@ -5894,24 +5765,24 @@
           "date": "2026-12-14",
           "status": "餘額",
           "bed_avail": 0,
-          "tent_avail": 19,
-          "queue": 1,
+          "tent_avail": 18,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 5,
+          "approved": 6,
           "total_bed_used": 0,
-          "total_tent_used": 5,
+          "total_tent_used": 6,
           "note": null
         },
         {
           "date": "2026-12-15",
           "status": "餘額",
           "bed_avail": 0,
-          "tent_avail": 24,
-          "queue": 1,
+          "tent_avail": 23,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 0,
+          "approved": 1,
           "total_bed_used": 0,
-          "total_tent_used": 0,
+          "total_tent_used": 1,
           "note": null
         },
         {
@@ -6168,24 +6039,24 @@
         {
           "date": "2026-12-18",
           "status": "餘額",
-          "bed_avail": 11,
+          "bed_avail": 10,
           "tent_avail": 0,
-          "queue": 1,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 1,
-          "total_bed_used": 1,
+          "approved": 2,
+          "total_bed_used": 2,
           "total_tent_used": 0,
           "note": null
         },
         {
           "date": "2026-12-19",
           "status": "餘額",
-          "bed_avail": 6,
+          "bed_avail": 5,
           "tent_avail": 0,
-          "queue": 1,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 6,
-          "total_bed_used": 6,
+          "approved": 7,
+          "total_bed_used": 7,
           "total_tent_used": 0,
           "note": null
         },
@@ -6252,12 +6123,12 @@
         {
           "date": "2026-12-25",
           "status": "餘額",
-          "bed_avail": 4,
+          "bed_avail": 2,
           "tent_avail": 0,
-          "queue": 4,
-          "reviewing": 0,
+          "queue": 2,
+          "reviewing": 2,
           "approved": 6,
-          "total_bed_used": 8,
+          "total_bed_used": 10,
           "total_tent_used": 0,
           "note": null
         },
@@ -6371,12 +6242,12 @@
         {
           "date": "2026-12-16",
           "status": "餘額",
-          "bed_avail": 24,
+          "bed_avail": 23,
           "tent_avail": 0,
-          "queue": 3,
+          "queue": 2,
           "reviewing": 2,
-          "approved": 14,
-          "total_bed_used": 18,
+          "approved": 15,
+          "total_bed_used": 19,
           "total_tent_used": 0,
           "note": null
         },
@@ -6385,7 +6256,7 @@
           "status": "餘額",
           "bed_avail": 30,
           "tent_avail": 0,
-          "queue": 0,
+          "queue": 1,
           "reviewing": 0,
           "approved": 12,
           "total_bed_used": 12,
@@ -6395,12 +6266,12 @@
         {
           "date": "2026-12-18",
           "status": "餘額",
-          "bed_avail": 40,
+          "bed_avail": 39,
           "tent_avail": 0,
-          "queue": 1,
-          "reviewing": 0,
+          "queue": 0,
+          "reviewing": 1,
           "approved": 2,
-          "total_bed_used": 2,
+          "total_bed_used": 3,
           "total_tent_used": 0,
           "note": null
         },
@@ -6419,12 +6290,12 @@
         {
           "date": "2026-12-20",
           "status": "餘額",
-          "bed_avail": 20,
+          "bed_avail": 39,
           "tent_avail": 0,
           "queue": 0,
           "reviewing": 0,
-          "approved": 22,
-          "total_bed_used": 22,
+          "approved": 3,
+          "total_bed_used": 3,
           "total_tent_used": 0,
           "note": null
         },
@@ -6467,12 +6338,12 @@
         {
           "date": "2026-12-24",
           "status": "餘額",
-          "bed_avail": 28,
+          "bed_avail": 26,
           "tent_avail": 0,
-          "queue": 12,
-          "reviewing": 2,
+          "queue": 10,
+          "reviewing": 4,
           "approved": 2,
-          "total_bed_used": 14,
+          "total_bed_used": 16,
           "total_tent_used": 0,
           "note": null
         },
@@ -6491,12 +6362,12 @@
         {
           "date": "2026-12-26",
           "status": "餘額",
-          "bed_avail": 17,
+          "bed_avail": 13,
           "tent_avail": 0,
-          "queue": 9,
-          "reviewing": 2,
+          "queue": 5,
+          "reviewing": 6,
           "approved": 18,
-          "total_bed_used": 25,
+          "total_bed_used": 29,
           "total_tent_used": 0,
           "note": null
         },
@@ -6515,12 +6386,12 @@
         {
           "date": "2026-12-28",
           "status": "餘額",
-          "bed_avail": 40,
+          "bed_avail": 37,
           "tent_avail": 0,
-          "queue": 3,
-          "reviewing": 0,
+          "queue": 0,
+          "reviewing": 3,
           "approved": 2,
-          "total_bed_used": 2,
+          "total_bed_used": 5,
           "total_tent_used": 0,
           "note": null
         },
@@ -6840,8 +6711,8 @@
           "bed_avail": 15,
           "tent_avail": 0,
           "queue": 2,
-          "reviewing": 3,
-          "approved": 0,
+          "reviewing": 2,
+          "approved": 1,
           "total_bed_used": 5,
           "total_tent_used": 0,
           "note": null
@@ -6851,9 +6722,9 @@
           "status": "餘額",
           "bed_avail": 17,
           "tent_avail": 0,
-          "queue": 0,
-          "reviewing": 2,
-          "approved": 1,
+          "queue": 1,
+          "reviewing": 1,
+          "approved": 2,
           "total_bed_used": 3,
           "total_tent_used": 0,
           "note": null
@@ -6861,12 +6732,12 @@
         {
           "date": "2026-12-19",
           "status": "餘額",
-          "bed_avail": 13,
+          "bed_avail": 12,
           "tent_avail": 0,
           "queue": 1,
           "reviewing": 0,
-          "approved": 7,
-          "total_bed_used": 7,
+          "approved": 8,
+          "total_bed_used": 8,
           "total_tent_used": 0,
           "note": null
         },
@@ -7064,12 +6935,12 @@
         {
           "date": "2026-12-17",
           "status": "餘額",
-          "bed_avail": 1,
+          "bed_avail": 0,
           "tent_avail": 5,
-          "queue": 1,
-          "reviewing": 0,
+          "queue": 0,
+          "reviewing": 1,
           "approved": 14,
-          "total_bed_used": 11,
+          "total_bed_used": 12,
           "total_tent_used": 3,
           "note": null
         },
@@ -7078,7 +6949,7 @@
           "status": "餘額",
           "bed_avail": 12,
           "tent_avail": 8,
-          "queue": 0,
+          "queue": 1,
           "reviewing": 0,
           "approved": 0,
           "total_bed_used": 0,
@@ -7112,13 +6983,13 @@
         {
           "date": "2026-12-21",
           "status": "餘額",
-          "bed_avail": 0,
-          "tent_avail": 1,
+          "bed_avail": 12,
+          "tent_avail": 8,
           "queue": 0,
           "reviewing": 0,
-          "approved": 19,
-          "total_bed_used": 12,
-          "total_tent_used": 7,
+          "approved": 0,
+          "total_bed_used": 0,
+          "total_tent_used": 0,
           "note": null
         },
         {
@@ -7160,13 +7031,13 @@
         {
           "date": "2026-12-25",
           "status": "餘額",
-          "bed_avail": 1,
-          "tent_avail": 8,
-          "queue": 8,
-          "reviewing": 0,
+          "bed_avail": 0,
+          "tent_avail": 7,
+          "queue": 6,
+          "reviewing": 2,
           "approved": 5,
-          "total_bed_used": 11,
-          "total_tent_used": 0,
+          "total_bed_used": 12,
+          "total_tent_used": 1,
           "note": null
         },
         {
@@ -7771,7 +7642,7 @@
           "status": "餘額",
           "bed_avail": 17,
           "tent_avail": 0,
-          "queue": 0,
+          "queue": 1,
           "reviewing": 0,
           "approved": 3,
           "total_bed_used": 3,
@@ -8892,45 +8763,57 @@
         {
           "date": "2026-12-18",
           "status": "餘額",
-          "bed_avail": 6,
+          "bed_avail": 5,
           "tent_avail": 0,
-          "queue": 1,
-          "reviewing": 0,
+          "queue": 0,
+          "reviewing": 1,
           "approved": 14,
-          "total_bed_used": 14,
+          "total_bed_used": 15,
           "total_tent_used": 0,
           "note": null
         },
         {
           "date": "2026-12-19",
           "status": "餘額",
-          "bed_avail": 6,
+          "bed_avail": 5,
           "tent_avail": 0,
-          "queue": 1,
-          "reviewing": 0,
+          "queue": 0,
+          "reviewing": 1,
           "approved": 14,
-          "total_bed_used": 14,
+          "total_bed_used": 15,
           "total_tent_used": 0,
           "note": null
         },
         {
           "date": "2026-12-20",
           "status": "餘額",
-          "bed_avail": 20,
+          "bed_avail": 19,
           "tent_avail": 0,
-          "queue": 1,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 0,
-          "total_bed_used": 0,
+          "approved": 1,
+          "total_bed_used": 1,
           "total_tent_used": 0,
           "note": null
         },
         {
           "date": "2026-12-21",
           "status": "餘額",
+          "bed_avail": 19,
+          "tent_avail": 0,
+          "queue": 0,
+          "reviewing": 0,
+          "approved": 1,
+          "total_bed_used": 1,
+          "total_tent_used": 0,
+          "note": null
+        },
+        {
+          "date": "2026-12-22",
+          "status": "餘額",
           "bed_avail": 20,
           "tent_avail": 0,
-          "queue": 1,
+          "queue": 0,
           "reviewing": 0,
           "approved": 0,
           "total_bed_used": 0,
@@ -8938,26 +8821,14 @@
           "note": null
         },
         {
-          "date": "2026-12-22",
-          "status": "餘額",
-          "bed_avail": 1,
-          "tent_avail": 0,
-          "queue": 0,
-          "reviewing": 0,
-          "approved": 19,
-          "total_bed_used": 19,
-          "total_tent_used": 0,
-          "note": null
-        },
-        {
           "date": "2026-12-23",
           "status": "餘額",
-          "bed_avail": 1,
+          "bed_avail": 20,
           "tent_avail": 0,
           "queue": 0,
           "reviewing": 0,
-          "approved": 19,
-          "total_bed_used": 19,
+          "approved": 0,
+          "total_bed_used": 0,
           "total_tent_used": 0,
           "note": null
         },
@@ -9143,12 +9014,12 @@
         {
           "date": "2026-12-20",
           "status": "餘額",
-          "bed_avail": 6,
+          "bed_avail": 5,
           "tent_avail": 0,
-          "queue": 1,
-          "reviewing": 0,
+          "queue": 0,
+          "reviewing": 1,
           "approved": 14,
-          "total_bed_used": 14,
+          "total_bed_used": 15,
           "total_tent_used": 0,
           "note": null
         },
@@ -9191,12 +9062,12 @@
         {
           "date": "2026-12-24",
           "status": "餘額",
-          "bed_avail": 1,
+          "bed_avail": 20,
           "tent_avail": 0,
           "queue": 1,
           "reviewing": 0,
-          "approved": 19,
-          "total_bed_used": 19,
+          "approved": 0,
+          "total_bed_used": 0,
           "total_tent_used": 0,
           "note": null
         },
@@ -9382,24 +9253,24 @@
         {
           "date": "2026-12-21",
           "status": "餘額",
-          "bed_avail": 6,
+          "bed_avail": 5,
           "tent_avail": 0,
-          "queue": 1,
-          "reviewing": 0,
+          "queue": 0,
+          "reviewing": 1,
           "approved": 14,
-          "total_bed_used": 14,
+          "total_bed_used": 15,
           "total_tent_used": 0,
           "note": null
         },
         {
           "date": "2026-12-22",
           "status": "餘額",
-          "bed_avail": 20,
+          "bed_avail": 19,
           "tent_avail": 0,
-          "queue": 1,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 0,
-          "total_bed_used": 0,
+          "approved": 1,
+          "total_bed_used": 1,
           "total_tent_used": 0,
           "note": null
         },
@@ -9430,24 +9301,24 @@
         {
           "date": "2026-12-25",
           "status": "餘額",
-          "bed_avail": 1,
+          "bed_avail": 20,
           "tent_avail": 0,
           "queue": 0,
           "reviewing": 0,
-          "approved": 19,
-          "total_bed_used": 19,
+          "approved": 0,
+          "total_bed_used": 0,
           "total_tent_used": 0,
           "note": null
         },
         {
           "date": "2026-12-26",
           "status": "餘額",
-          "bed_avail": 7,
+          "bed_avail": 6,
           "tent_avail": 0,
-          "queue": 7,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 6,
-          "total_bed_used": 13,
+          "approved": 14,
+          "total_bed_used": 14,
           "total_tent_used": 0,
           "note": null
         },
@@ -9884,25 +9755,25 @@
         {
           "date": "2026-12-25",
           "status": "餘額",
-          "bed_avail": 3,
-          "tent_avail": 24,
-          "queue": 9,
+          "bed_avail": 0,
+          "tent_avail": 18,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 21,
-          "total_bed_used": 21,
-          "total_tent_used": 0,
+          "approved": 30,
+          "total_bed_used": 24,
+          "total_tent_used": 6,
           "note": null
         },
         {
           "date": "2026-12-26",
           "status": "餘額",
           "bed_avail": 0,
-          "tent_avail": 23,
-          "queue": 1,
+          "tent_avail": 22,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 25,
+          "approved": 26,
           "total_bed_used": 24,
-          "total_tent_used": 1,
+          "total_tent_used": 2,
           "note": null
         },
         {
@@ -10063,12 +9934,12 @@
         {
           "date": "2026-12-21",
           "status": "餘額",
-          "bed_avail": 7,
+          "bed_avail": 6,
           "tent_avail": 4,
-          "queue": 1,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 9,
-          "total_bed_used": 9,
+          "approved": 10,
+          "total_bed_used": 10,
           "total_tent_used": 0,
           "note": null
         },
@@ -10171,24 +10042,24 @@
         {
           "date": "2026-12-30",
           "status": "餘額",
-          "bed_avail": 16,
+          "bed_avail": 14,
           "tent_avail": 4,
-          "queue": 2,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 0,
-          "total_bed_used": 0,
+          "approved": 2,
+          "total_bed_used": 2,
           "total_tent_used": 0,
           "note": null
         },
         {
           "date": "2026-12-31",
           "status": "餘額",
-          "bed_avail": 5,
+          "bed_avail": 3,
           "tent_avail": 4,
-          "queue": 2,
-          "reviewing": 11,
+          "queue": 0,
+          "reviewing": 13,
           "approved": 0,
-          "total_bed_used": 11,
+          "total_bed_used": 13,
           "total_tent_used": 0,
           "note": null
         }
@@ -10959,12 +10830,12 @@
         {
           "date": "2026-12-20",
           "status": "餘額",
-          "bed_avail": 20,
+          "bed_avail": 14,
           "tent_avail": 12,
-          "queue": 6,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 4,
-          "total_bed_used": 4,
+          "approved": 10,
+          "total_bed_used": 10,
           "total_tent_used": 0,
           "note": null
         },
@@ -11021,9 +10892,9 @@
           "status": "餘額",
           "bed_avail": 0,
           "tent_avail": 1,
-          "queue": 4,
-          "reviewing": 2,
-          "approved": 29,
+          "queue": 7,
+          "reviewing": 0,
+          "approved": 31,
           "total_bed_used": 24,
           "total_tent_used": 11,
           "note": null
@@ -11033,7 +10904,7 @@
           "status": "額滿",
           "bed_avail": 0,
           "tent_avail": 0,
-          "queue": 20,
+          "queue": 23,
           "reviewing": 0,
           "approved": 30,
           "total_bed_used": 24,
@@ -11187,12 +11058,12 @@
           "date": "2026-12-20",
           "status": "餘額",
           "bed_avail": 0,
-          "tent_avail": 13,
-          "queue": 1,
+          "tent_avail": 12,
+          "queue": 0,
           "reviewing": 0,
-          "approved": 11,
+          "approved": 12,
           "total_bed_used": 0,
-          "total_tent_used": 11,
+          "total_tent_used": 12,
           "note": null
         },
         {
@@ -11295,12 +11166,12 @@
           "date": "2026-12-29",
           "status": "餘額",
           "bed_avail": 0,
-          "tent_avail": 13,
-          "queue": 2,
-          "reviewing": 11,
+          "tent_avail": 11,
+          "queue": 0,
+          "reviewing": 13,
           "approved": 0,
           "total_bed_used": 0,
-          "total_tent_used": 11,
+          "total_tent_used": 13,
           "note": null
         },
         {
@@ -11510,8 +11381,20 @@
           "date": "2026-12-28",
           "status": "餘額",
           "bed_avail": 0,
+          "tent_avail": 20,
+          "queue": 0,
+          "reviewing": 0,
+          "approved": 4,
+          "total_bed_used": 0,
+          "total_tent_used": 4,
+          "note": null
+        },
+        {
+          "date": "2026-12-29",
+          "status": "餘額",
+          "bed_avail": 0,
           "tent_avail": 22,
-          "queue": 2,
+          "queue": 0,
           "reviewing": 0,
           "approved": 2,
           "total_bed_used": 0,
@@ -11519,27 +11402,15 @@
           "note": null
         },
         {
-          "date": "2026-12-29",
-          "status": "餘額",
-          "bed_avail": 0,
-          "tent_avail": 24,
-          "queue": 2,
-          "reviewing": 0,
-          "approved": 0,
-          "total_bed_used": 0,
-          "total_tent_used": 0,
-          "note": null
-        },
-        {
           "date": "2026-12-30",
           "status": "餘額",
           "bed_avail": 0,
-          "tent_avail": 13,
-          "queue": 2,
-          "reviewing": 11,
+          "tent_avail": 11,
+          "queue": 0,
+          "reviewing": 13,
           "approved": 0,
           "total_bed_used": 0,
-          "total_tent_used": 11,
+          "total_tent_used": 13,
           "note": null
         },
         {
@@ -11576,21 +11447,21 @@
             "bed_avail": 5,
             "tent_avail": 0,
             "queue": 5,
-            "reviewing": 56,
-            "approved": 70,
+            "reviewing": 43,
+            "approved": 83,
             "total_bed_used": 131,
             "total_tent_used": 0,
             "note": null
           },
           {
             "date": "2027-01-02",
-            "status": "餘額",
-            "bed_avail": 2,
+            "status": "額滿",
+            "bed_avail": 0,
             "tent_avail": 0,
             "queue": 8,
-            "reviewing": 45,
-            "approved": 81,
-            "total_bed_used": 134,
+            "reviewing": 29,
+            "approved": 99,
+            "total_bed_used": 136,
             "total_tent_used": 0,
             "note": null
           },
@@ -11621,12 +11492,12 @@
           {
             "date": "2027-01-05",
             "status": "餘額",
-            "bed_avail": 72,
+            "bed_avail": 95,
             "tent_avail": 0,
             "queue": 0,
-            "reviewing": 64,
+            "reviewing": 41,
             "approved": 0,
-            "total_bed_used": 64,
+            "total_bed_used": 41,
             "total_tent_used": 0,
             "note": null
           },
@@ -11648,8 +11519,8 @@
             "bed_avail": 104,
             "tent_avail": 0,
             "queue": 0,
-            "reviewing": 32,
-            "approved": 0,
+            "reviewing": 29,
+            "approved": 3,
             "total_bed_used": 32,
             "total_tent_used": 0,
             "note": null
@@ -11657,24 +11528,24 @@
           {
             "date": "2027-01-08",
             "status": "餘額",
-            "bed_avail": 89,
+            "bed_avail": 88,
             "tent_avail": 0,
-            "queue": 1,
-            "reviewing": 47,
+            "queue": 3,
+            "reviewing": 48,
             "approved": 0,
-            "total_bed_used": 47,
+            "total_bed_used": 48,
             "total_tent_used": 0,
             "note": null
           },
           {
             "date": "2027-01-09",
-            "status": "餘額",
-            "bed_avail": 136,
+            "status": "額滿",
+            "bed_avail": 0,
             "tent_avail": 0,
-            "queue": 190,
-            "reviewing": 0,
+            "queue": 17,
+            "reviewing": 136,
             "approved": 0,
-            "total_bed_used": 0,
+            "total_bed_used": 136,
             "total_tent_used": 0,
             "note": null
           },
@@ -11839,7 +11710,7 @@
             "status": "餘額",
             "bed_avail": 136,
             "tent_avail": 0,
-            "queue": 65,
+            "queue": 67,
             "reviewing": 0,
             "approved": 0,
             "total_bed_used": 0,
@@ -11958,9 +11829,9 @@
             "status": "額滿",
             "bed_avail": 0,
             "tent_avail": 0,
-            "queue": 10,
+            "queue": 7,
             "reviewing": 5,
-            "approved": 16,
+            "approved": 19,
             "total_bed_used": 15,
             "total_tent_used": 9,
             "note": null
@@ -11970,9 +11841,9 @@
             "status": "額滿",
             "bed_avail": 0,
             "tent_avail": 0,
-            "queue": 10,
+            "queue": 7,
             "reviewing": 5,
-            "approved": 13,
+            "approved": 16,
             "total_bed_used": 15,
             "total_tent_used": 9,
             "note": null
@@ -12028,33 +11899,9 @@
           {
             "date": "2027-01-07",
             "status": "餘額",
-            "bed_avail": 10,
-            "tent_avail": 9,
-            "queue": 0,
-            "reviewing": 5,
-            "approved": 0,
-            "total_bed_used": 5,
-            "total_tent_used": 0,
-            "note": null
-          },
-          {
-            "date": "2027-01-08",
-            "status": "餘額",
-            "bed_avail": 0,
-            "tent_avail": 8,
-            "queue": 0,
-            "reviewing": 16,
-            "approved": 0,
-            "total_bed_used": 15,
-            "total_tent_used": 1,
-            "note": null
-          },
-          {
-            "date": "2027-01-09",
-            "status": "餘額",
             "bed_avail": 15,
             "tent_avail": 9,
-            "queue": 29,
+            "queue": 0,
             "reviewing": 0,
             "approved": 0,
             "total_bed_used": 0,
@@ -12062,11 +11909,35 @@
             "note": null
           },
           {
+            "date": "2027-01-08",
+            "status": "餘額",
+            "bed_avail": 4,
+            "tent_avail": 9,
+            "queue": 2,
+            "reviewing": 11,
+            "approved": 0,
+            "total_bed_used": 11,
+            "total_tent_used": 0,
+            "note": null
+          },
+          {
+            "date": "2027-01-09",
+            "status": "餘額",
+            "bed_avail": 0,
+            "tent_avail": 1,
+            "queue": 0,
+            "reviewing": 23,
+            "approved": 0,
+            "total_bed_used": 15,
+            "total_tent_used": 8,
+            "note": null
+          },
+          {
             "date": "2027-01-10",
             "status": "餘額",
             "bed_avail": 15,
             "tent_avail": 9,
-            "queue": 4,
+            "queue": 1,
             "reviewing": 0,
             "approved": 0,
             "total_bed_used": 0,
@@ -12078,7 +11949,7 @@
             "status": "餘額",
             "bed_avail": 15,
             "tent_avail": 9,
-            "queue": 3,
+            "queue": 4,
             "reviewing": 0,
             "approved": 0,
             "total_bed_used": 0,
@@ -12114,7 +11985,7 @@
             "status": "餘額",
             "bed_avail": 15,
             "tent_avail": 9,
-            "queue": 5,
+            "queue": 0,
             "reviewing": 0,
             "approved": 0,
             "total_bed_used": 0,
@@ -12126,7 +11997,7 @@
             "status": "餘額",
             "bed_avail": 15,
             "tent_avail": 9,
-            "queue": 14,
+            "queue": 9,
             "reviewing": 0,
             "approved": 0,
             "total_bed_used": 0,
@@ -12138,7 +12009,7 @@
             "status": "餘額",
             "bed_avail": 15,
             "tent_avail": 9,
-            "queue": 23,
+            "queue": 18,
             "reviewing": 0,
             "approved": 0,
             "total_bed_used": 0,
@@ -12198,7 +12069,7 @@
             "status": "餘額",
             "bed_avail": 15,
             "tent_avail": 9,
-            "queue": 5,
+            "queue": 2,
             "reviewing": 0,
             "approved": 0,
             "total_bed_used": 0,
@@ -12210,7 +12081,7 @@
             "status": "餘額",
             "bed_avail": 15,
             "tent_avail": 9,
-            "queue": 7,
+            "queue": 4,
             "reviewing": 0,
             "approved": 0,
             "total_bed_used": 0,
@@ -12222,7 +12093,7 @@
             "status": "餘額",
             "bed_avail": 15,
             "tent_avail": 9,
-            "queue": 12,
+            "queue": 7,
             "reviewing": 0,
             "approved": 0,
             "total_bed_used": 0,
@@ -12722,24 +12593,24 @@
           {
             "date": "2027-01-01",
             "status": "餘額",
-            "bed_avail": 12,
+            "bed_avail": 10,
             "tent_avail": 0,
-            "queue": 2,
-            "reviewing": 0,
+            "queue": 0,
+            "reviewing": 2,
             "approved": 0,
-            "total_bed_used": 0,
+            "total_bed_used": 2,
             "total_tent_used": 0,
             "note": null
           },
           {
             "date": "2027-01-02",
             "status": "餘額",
-            "bed_avail": 12,
+            "bed_avail": 10,
             "tent_avail": 0,
-            "queue": 2,
-            "reviewing": 0,
+            "queue": 0,
+            "reviewing": 2,
             "approved": 0,
-            "total_bed_used": 0,
+            "total_bed_used": 2,
             "total_tent_used": 0,
             "note": null
           },
@@ -13395,9 +13266,9 @@
             "status": "餘額",
             "bed_avail": 39,
             "tent_avail": 0,
-            "queue": 3,
+            "queue": 2,
             "reviewing": 0,
-            "approved": 0,
+            "approved": 1,
             "total_bed_used": 3,
             "total_tent_used": 0,
             "note": null
@@ -13742,9 +13613,9 @@
             "status": "餘額",
             "bed_avail": 0,
             "tent_avail": 11,
-            "queue": 1,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 0,
+            "approved": 1,
             "total_bed_used": 0,
             "total_tent_used": 1,
             "note": null
@@ -14149,9 +14020,9 @@
             "status": "餘額",
             "bed_avail": 17,
             "tent_avail": 0,
-            "queue": 1,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 2,
+            "approved": 3,
             "total_bed_used": 3,
             "total_tent_used": 0,
             "note": null
@@ -15669,9 +15540,9 @@
             "status": "餘額",
             "bed_avail": 19,
             "tent_avail": 0,
-            "queue": 1,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 0,
+            "approved": 1,
             "total_bed_used": 1,
             "total_tent_used": 0,
             "note": null
@@ -19245,24 +19116,24 @@
           {
             "date": "2027-01-02",
             "status": "餘額",
-            "bed_avail": 8,
+            "bed_avail": 6,
             "tent_avail": 4,
-            "queue": 2,
-            "reviewing": 0,
+            "queue": 0,
+            "reviewing": 2,
             "approved": 8,
-            "total_bed_used": 8,
+            "total_bed_used": 10,
             "total_tent_used": 0,
             "note": null
           },
           {
             "date": "2027-01-03",
             "status": "餘額",
-            "bed_avail": 6,
+            "bed_avail": 1,
             "tent_avail": 4,
-            "queue": 11,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 3,
-            "total_bed_used": 10,
+            "approved": 15,
+            "total_bed_used": 15,
             "total_tent_used": 0,
             "note": null
           },
@@ -20011,12 +19882,12 @@
           {
             "date": "2027-01-02",
             "status": "餘額",
-            "bed_avail": 13,
+            "bed_avail": 12,
             "tent_avail": 0,
-            "queue": 7,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 0,
-            "total_bed_used": 7,
+            "approved": 8,
+            "total_bed_used": 8,
             "total_tent_used": 0,
             "note": null
           },
@@ -20861,13 +20732,13 @@
           {
             "date": "2027-01-09",
             "status": "餘額",
-            "bed_avail": 24,
-            "tent_avail": 12,
-            "queue": 40,
-            "reviewing": 0,
+            "bed_avail": 0,
+            "tent_avail": 1,
+            "queue": 0,
+            "reviewing": 35,
             "approved": 0,
-            "total_bed_used": 0,
-            "total_tent_used": 0,
+            "total_bed_used": 24,
+            "total_tent_used": 11,
             "note": null
           },
           {
@@ -21149,12 +21020,12 @@
             "date": "2027-01-01",
             "status": "餘額",
             "bed_avail": 0,
-            "tent_avail": 24,
-            "queue": 2,
-            "reviewing": 0,
+            "tent_avail": 22,
+            "queue": 0,
+            "reviewing": 2,
             "approved": 0,
             "total_bed_used": 0,
-            "total_tent_used": 0,
+            "total_tent_used": 2,
             "note": null
           },
           {
@@ -21544,12 +21415,12 @@
             "date": "2027-01-02",
             "status": "餘額",
             "bed_avail": 0,
-            "tent_avail": 24,
-            "queue": 4,
+            "tent_avail": 20,
+            "queue": 0,
             "reviewing": 0,
-            "approved": 0,
+            "approved": 4,
             "total_bed_used": 0,
-            "total_tent_used": 0,
+            "total_tent_used": 4,
             "note": null
           },
           {
@@ -22033,8 +21904,8 @@
           "items": [
             {
               "label": "天池山莊床位",
-              "remaining": 40,
-              "applications": 2
+              "remaining": 42,
+              "applications": 0
             },
             {
               "label": "天池營地帳篷4*4(建議8人)",
@@ -22053,7 +21924,7 @@
           "items": [
             {
               "label": "天池山莊床位",
-              "remaining": 45,
+              "remaining": 47,
               "applications": 0
             },
             {
@@ -22073,7 +21944,7 @@
           "items": [
             {
               "label": "天池山莊床位",
-              "remaining": 34,
+              "remaining": 36,
               "applications": 0
             },
             {
@@ -22114,7 +21985,7 @@
             {
               "label": "天池山莊床位",
               "remaining": 50,
-              "applications": 5
+              "applications": 0
             },
             {
               "label": "天池營地帳篷4*4(建議8人)",
@@ -22133,13 +22004,13 @@
           "items": [
             {
               "label": "天池山莊床位",
-              "remaining": 0,
-              "applications": 214
+              "remaining": 3,
+              "applications": 211
             },
             {
               "label": "天池營地帳篷4*4(建議8人)",
               "remaining": 2,
-              "applications": 1
+              "applications": 0
             },
             {
               "label": "天池營地帳篷3*3(建議6人)",
@@ -22153,13 +22024,13 @@
           "items": [
             {
               "label": "天池山莊床位",
-              "remaining": 2,
-              "applications": 261
+              "remaining": 8,
+              "applications": 256
             },
             {
               "label": "天池營地帳篷4*4(建議8人)",
               "remaining": 3,
-              "applications": 2
+              "applications": 0
             },
             {
               "label": "天池營地帳篷3*3(建議6人)",
@@ -22174,7 +22045,7 @@
             {
               "label": "天池山莊床位",
               "remaining": 37,
-              "applications": 5
+              "applications": 0
             },
             {
               "label": "天池營地帳篷4*4(建議8人)",
@@ -22193,8 +22064,8 @@
           "items": [
             {
               "label": "天池山莊床位",
-              "remaining": 57,
-              "applications": 3
+              "remaining": 59,
+              "applications": 0
             },
             {
               "label": "天池營地帳篷4*4(建議8人)",
@@ -22309,7 +22180,7 @@
             {
               "label": "向陽山屋床位",
               "remaining": 70,
-              "applications": 0
+              "applications": 6
             }
           ]
         },
@@ -22319,7 +22190,7 @@
             {
               "label": "向陽山屋床位",
               "remaining": 39,
-              "applications": 32
+              "applications": 38
             }
           ]
         },
@@ -22378,8 +22249,8 @@
           "items": [
             {
               "label": "向陽山屋床位",
-              "remaining": 51,
-              "applications": 26
+              "remaining": 53,
+              "applications": 28
             }
           ]
         },
@@ -22439,7 +22310,7 @@
             {
               "label": "向陽山屋床位",
               "remaining": 6,
-              "applications": 69
+              "applications": 72
             }
           ]
         },
@@ -22538,8 +22409,8 @@
           "items": [
             {
               "label": "嘉明湖山屋床位",
-              "remaining": 3,
-              "applications": 90
+              "remaining": 8,
+              "applications": 85
             },
             {
               "label": "嘉明湖營地營地",
@@ -22568,8 +22439,8 @@
           "items": [
             {
               "label": "嘉明湖山屋床位",
-              "remaining": 52,
-              "applications": 18
+              "remaining": 53,
+              "applications": 17
             },
             {
               "label": "嘉明湖營地營地",
@@ -22628,8 +22499,8 @@
           "items": [
             {
               "label": "嘉明湖山屋床位",
-              "remaining": 2,
-              "applications": 169
+              "remaining": 6,
+              "applications": 165
             },
             {
               "label": "嘉明湖營地營地",
@@ -22643,8 +22514,8 @@
           "items": [
             {
               "label": "嘉明湖山屋床位",
-              "remaining": 1,
-              "applications": 244
+              "remaining": 3,
+              "applications": 242
             },
             {
               "label": "嘉明湖營地營地",
@@ -22659,12 +22530,12 @@
             {
               "label": "嘉明湖山屋床位",
               "remaining": 32,
-              "applications": 42
+              "applications": 41
             },
             {
               "label": "嘉明湖營地營地",
               "remaining": 5,
-              "applications": 1
+              "applications": 6
             }
           ]
         },
@@ -22719,7 +22590,7 @@
             {
               "label": "嘉明湖山屋床位",
               "remaining": 10,
-              "applications": 103
+              "applications": 106
             },
             {
               "label": "嘉明湖營地營地",
@@ -22784,7 +22655,7 @@
             {
               "label": "檜谷山莊",
               "remaining": 13,
-              "applications": 32
+              "applications": 33
             },
             {
               "label": "檜谷山莊周圍營地四人帳篷",
@@ -22799,7 +22670,7 @@
             {
               "label": "檜谷山莊",
               "remaining": 1,
-              "applications": 68
+              "applications": 69
             },
             {
               "label": "檜谷山莊周圍營地四人帳篷",
@@ -22813,7 +22684,7 @@
           "items": [
             {
               "label": "檜谷山莊",
-              "remaining": 0,
+              "remaining": 3,
               "applications": 127
             },
             {
@@ -22834,7 +22705,7 @@
             {
               "label": "檜谷山莊周圍營地四人帳篷",
               "remaining": 1,
-              "applications": 14
+              "applications": 15
             }
           ]
         },
@@ -22859,7 +22730,7 @@
             {
               "label": "檜谷山莊",
               "remaining": 23,
-              "applications": 19
+              "applications": 22
             },
             {
               "label": "檜谷山莊周圍營地四人帳篷",
@@ -22994,7 +22865,7 @@
             {
               "label": "檜谷山莊",
               "remaining": 19,
-              "applications": 51
+              "applications": 53
             },
             {
               "label": "檜谷山莊周圍營地四人帳篷",
@@ -23018,8 +22889,8 @@
             "items": [
               {
                 "label": "天池山莊床位",
-                "remaining": 0,
-                "applications": 173
+                "remaining": 6,
+                "applications": 157
               },
               {
                 "label": "天池營地帳篷4*4(建議8人)",
@@ -23028,7 +22899,7 @@
               },
               {
                 "label": "天池營地帳篷3*3(建議6人)",
-                "remaining": 0,
+                "remaining": 2,
                 "applications": 1
               }
             ]
@@ -23038,8 +22909,8 @@
             "items": [
               {
                 "label": "天池山莊床位",
-                "remaining": 0,
-                "applications": 165
+                "remaining": 9,
+                "applications": 162
               },
               {
                 "label": "天池營地帳篷4*4(建議8人)",
@@ -23048,7 +22919,7 @@
               },
               {
                 "label": "天池營地帳篷3*3(建議6人)",
-                "remaining": 16,
+                "remaining": 17,
                 "applications": 0
               }
             ]
@@ -23158,8 +23029,8 @@
             "items": [
               {
                 "label": "天池山莊床位",
-                "remaining": 76,
-                "applications": 28
+                "remaining": 73,
+                "applications": 0
               },
               {
                 "label": "天池營地帳篷4*4(建議8人)",
@@ -23169,7 +23040,7 @@
               {
                 "label": "天池營地帳篷3*3(建議6人)",
                 "remaining": 23,
-                "applications": 1
+                "applications": 0
               }
             ]
           },
@@ -23199,7 +23070,7 @@
               {
                 "label": "天池山莊床位",
                 "remaining": 87,
-                "applications": 19
+                "applications": 21
               },
               {
                 "label": "天池營地帳篷4*4(建議8人)",
@@ -23239,7 +23110,7 @@
               {
                 "label": "天池山莊床位",
                 "remaining": 88,
-                "applications": 8
+                "applications": 12
               },
               {
                 "label": "天池營地帳篷4*4(建議8人)",
@@ -23319,7 +23190,7 @@
               {
                 "label": "天池山莊床位",
                 "remaining": 88,
-                "applications": 81
+                "applications": 90
               },
               {
                 "label": "天池營地帳篷4*4(建議8人)",
@@ -23419,7 +23290,7 @@
               {
                 "label": "天池山莊床位",
                 "remaining": 88,
-                "applications": 14
+                "applications": 12
               },
               {
                 "label": "天池營地帳篷4*4(建議8人)",
@@ -23439,7 +23310,7 @@
               {
                 "label": "天池山莊床位",
                 "remaining": 88,
-                "applications": 7
+                "applications": 5
               },
               {
                 "label": "天池營地帳篷4*4(建議8人)",
@@ -23599,7 +23470,7 @@
               {
                 "label": "天池山莊床位",
                 "remaining": 88,
-                "applications": 66
+                "applications": 68
               },
               {
                 "label": "天池營地帳篷4*4(建議8人)",
@@ -23643,8 +23514,8 @@
             "items": [
               {
                 "label": "向陽山屋床位",
-                "remaining": 1,
-                "applications": 121
+                "remaining": 4,
+                "applications": 118
               }
             ]
           },
@@ -23653,8 +23524,8 @@
             "items": [
               {
                 "label": "向陽山屋床位",
-                "remaining": 50,
-                "applications": 58
+                "remaining": 56,
+                "applications": 52
               }
             ]
           },
@@ -23958,8 +23829,8 @@
             "items": [
               {
                 "label": "嘉明湖山屋床位",
-                "remaining": 2,
-                "applications": 295
+                "remaining": 5,
+                "applications": 292
               },
               {
                 "label": "嘉明湖營地營地",
@@ -23973,8 +23844,8 @@
             "items": [
               {
                 "label": "嘉明湖山屋床位",
-                "remaining": 0,
-                "applications": 250
+                "remaining": 5,
+                "applications": 245
               },
               {
                 "label": "嘉明湖營地營地",
@@ -23988,8 +23859,8 @@
             "items": [
               {
                 "label": "嘉明湖山屋床位",
-                "remaining": 36,
-                "applications": 34
+                "remaining": 37,
+                "applications": 33
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24064,7 +23935,7 @@
               {
                 "label": "嘉明湖山屋床位",
                 "remaining": 70,
-                "applications": 35
+                "applications": 34
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24079,7 +23950,7 @@
               {
                 "label": "嘉明湖山屋床位",
                 "remaining": 70,
-                "applications": 61
+                "applications": 60
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24094,7 +23965,7 @@
               {
                 "label": "嘉明湖山屋床位",
                 "remaining": 64,
-                "applications": 44
+                "applications": 45
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24214,7 +24085,7 @@
               {
                 "label": "嘉明湖山屋床位",
                 "remaining": 70,
-                "applications": 2
+                "applications": 5
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24289,7 +24160,7 @@
               {
                 "label": "嘉明湖山屋床位",
                 "remaining": 70,
-                "applications": 14
+                "applications": 13
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24304,7 +24175,7 @@
               {
                 "label": "嘉明湖山屋床位",
                 "remaining": 70,
-                "applications": 16
+                "applications": 14
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24319,7 +24190,7 @@
               {
                 "label": "嘉明湖山屋床位",
                 "remaining": 70,
-                "applications": 17
+                "applications": 15
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24364,7 +24235,7 @@
               {
                 "label": "嘉明湖山屋床位",
                 "remaining": 68,
-                "applications": 8
+                "applications": 9
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24379,7 +24250,7 @@
               {
                 "label": "嘉明湖山屋床位",
                 "remaining": 70,
-                "applications": 0
+                "applications": 2
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24394,7 +24265,7 @@
               {
                 "label": "嘉明湖山屋床位",
                 "remaining": 70,
-                "applications": 4
+                "applications": 6
               },
               {
                 "label": "嘉明湖營地營地",
@@ -24428,8 +24299,8 @@
             "items": [
               {
                 "label": "檜谷山莊",
-                "remaining": 0,
-                "applications": 382
+                "remaining": 5,
+                "applications": 380
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24443,8 +24314,8 @@
             "items": [
               {
                 "label": "檜谷山莊",
-                "remaining": 0,
-                "applications": 303
+                "remaining": 4,
+                "applications": 301
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24458,8 +24329,8 @@
             "items": [
               {
                 "label": "檜谷山莊",
-                "remaining": 10,
-                "applications": 48
+                "remaining": 11,
+                "applications": 47
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24474,7 +24345,7 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 14,
-                "applications": 28
+                "applications": 29
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24489,7 +24360,7 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 29,
-                "applications": 15
+                "applications": 16
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24504,7 +24375,7 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 25,
-                "applications": 17
+                "applications": 22
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24519,7 +24390,7 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 32,
-                "applications": 16
+                "applications": 25
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24534,12 +24405,12 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 42,
-                "applications": 293
+                "applications": 300
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
                 "remaining": 7,
-                "applications": 47
+                "applications": 54
               }
             ]
           },
@@ -24549,12 +24420,12 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 42,
-                "applications": 434
+                "applications": 447
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
                 "remaining": 7,
-                "applications": 65
+                "applications": 73
               }
             ]
           },
@@ -24564,12 +24435,12 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 42,
-                "applications": 71
+                "applications": 81
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
                 "remaining": 7,
-                "applications": 10
+                "applications": 11
               }
             ]
           },
@@ -24579,7 +24450,7 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 42,
-                "applications": 43
+                "applications": 51
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24624,7 +24495,7 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 42,
-                "applications": 35
+                "applications": 46
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24639,7 +24510,7 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 42,
-                "applications": 83
+                "applications": 94
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24654,7 +24525,7 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 42,
-                "applications": 315
+                "applications": 317
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -24879,7 +24750,7 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 42,
-                "applications": 5
+                "applications": 8
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -25030,8 +24901,8 @@
           "date": "2026-12-22",
           "fields": {
             "餘額": 1,
-            "待處理": 2,
-            "已通過": 3
+            "待處理": 0,
+            "已通過": 5
           },
           "closed": false,
           "note": null
@@ -25134,9 +25005,9 @@
         {
           "date": "2026-12-09",
           "fields": {
-            "餘額": 33,
+            "餘額": 34,
             "待處理": 0,
-            "已通過": 1
+            "已通過": 0
           },
           "closed": false,
           "note": null
@@ -25144,9 +25015,9 @@
         {
           "date": "2026-12-10",
           "fields": {
-            "餘額": 27,
+            "餘額": 30,
             "待處理": 0,
-            "已通過": 7
+            "已通過": 4
           },
           "closed": false,
           "note": null
@@ -25194,8 +25065,8 @@
         {
           "date": "2026-12-15",
           "fields": {
-            "餘額": 19,
-            "待處理": 0,
+            "餘額": 18,
+            "待處理": 1,
             "已通過": 15
           },
           "closed": false,
@@ -25204,8 +25075,8 @@
         {
           "date": "2026-12-16",
           "fields": {
-            "餘額": 10,
-            "待處理": 0,
+            "餘額": 9,
+            "待處理": 1,
             "已通過": 24
           },
           "closed": false,
@@ -25265,8 +25136,8 @@
           "date": "2026-12-22",
           "fields": {
             "餘額": 24,
-            "待處理": 4,
-            "已通過": 6
+            "待處理": 3,
+            "已通過": 7
           },
           "closed": false,
           "note": null
@@ -25275,8 +25146,8 @@
           "date": "2026-12-23",
           "fields": {
             "餘額": 9,
-            "待處理": 3,
-            "已通過": 22
+            "待處理": 0,
+            "已通過": 25
           },
           "closed": false,
           "note": null
@@ -25480,8 +25351,8 @@
           "date": "2026-12-20",
           "fields": {
             "餘額": 7,
-            "待處理": 1,
-            "已通過": 0
+            "待處理": 0,
+            "已通過": 1
           },
           "closed": false,
           "note": null
@@ -25614,9 +25485,9 @@
         {
           "date": "2026-12-10",
           "fields": {
-            "餘額": 9,
+            "餘額": 13,
             "待處理": 0,
-            "已通過": 31
+            "已通過": 27
           },
           "closed": false,
           "note": null
@@ -25624,9 +25495,9 @@
         {
           "date": "2026-12-11",
           "fields": {
-            "餘額": 1,
+            "餘額": 4,
             "待處理": 0,
-            "已通過": 39
+            "已通過": 36
           },
           "closed": false,
           "note": null
@@ -25715,8 +25586,8 @@
           "date": "2026-12-20",
           "fields": {
             "餘額": 2,
-            "待處理": 8,
-            "已通過": 30
+            "待處理": 7,
+            "已通過": 31
           },
           "closed": false,
           "note": null
@@ -25745,8 +25616,8 @@
           "date": "2026-12-23",
           "fields": {
             "餘額": 5,
-            "待處理": 5,
-            "已通過": 30
+            "待處理": 3,
+            "已通過": 32
           },
           "closed": false,
           "note": null
@@ -25784,8 +25655,8 @@
         {
           "date": "2026-12-27",
           "fields": {
-            "餘額": 0,
-            "待處理": 7,
+            "餘額": 2,
+            "待處理": 5,
             "已通過": 33
           },
           "closed": false,
@@ -25824,9 +25695,9 @@
         {
           "date": "2026-12-31",
           "fields": {
-            "餘額": 2,
-            "待處理": 4,
-            "已通過": 34
+            "餘額": 1,
+            "待處理": 3,
+            "已通過": 36
           },
           "closed": false,
           "note": null
@@ -25859,9 +25730,9 @@
         {
           "date": "2026-12-11",
           "fields": {
-            "餘額": 58,
+            "餘額": 59,
             "待處理": 0,
-            "已通過": 7
+            "已通過": 6
           },
           "closed": false,
           "note": null
@@ -25889,9 +25760,9 @@
         {
           "date": "2026-12-14",
           "fields": {
-            "餘額": 40,
+            "餘額": 41,
             "待處理": 0,
-            "已通過": 25
+            "已通過": 24
           },
           "closed": false,
           "note": null
@@ -25929,9 +25800,9 @@
         {
           "date": "2026-12-18",
           "fields": {
-            "餘額": 42,
+            "餘額": 45,
             "待處理": 0,
-            "已通過": 23
+            "已通過": 20
           },
           "closed": false,
           "note": null
@@ -25949,9 +25820,9 @@
         {
           "date": "2026-12-20",
           "fields": {
-            "餘額": 32,
+            "餘額": 35,
             "待處理": 0,
-            "已通過": 33
+            "已通過": 30
           },
           "closed": false,
           "note": null
@@ -25969,9 +25840,9 @@
         {
           "date": "2026-12-22",
           "fields": {
-            "餘額": 64,
+            "餘額": 63,
             "待處理": 0,
-            "已通過": 1
+            "已通過": 2
           },
           "closed": false,
           "note": null
@@ -26000,8 +25871,8 @@
           "date": "2026-12-25",
           "fields": {
             "餘額": 33,
-            "待處理": 4,
-            "已通過": 28
+            "待處理": 3,
+            "已通過": 29
           },
           "closed": false,
           "note": null
@@ -26339,9 +26210,9 @@
         {
           "date": "2026-12-12",
           "fields": {
-            "餘額": 11,
+            "餘額": 12,
             "待處理": 0,
-            "已通過": 27
+            "已通過": 26
           },
           "closed": false,
           "note": null
@@ -26349,9 +26220,9 @@
         {
           "date": "2026-12-13",
           "fields": {
-            "餘額": 4,
+            "餘額": 5,
             "待處理": 0,
-            "已通過": 34
+            "已通過": 33
           },
           "closed": false,
           "note": null
@@ -26449,9 +26320,9 @@
         {
           "date": "2026-12-23",
           "fields": {
-            "餘額": 32,
-            "待處理": 1,
-            "已通過": 5
+            "餘額": 31,
+            "待處理": 0,
+            "已通過": 7
           },
           "closed": false,
           "note": null
@@ -26489,9 +26360,9 @@
         {
           "date": "2026-12-27",
           "fields": {
-            "餘額": 9,
+            "餘額": 10,
             "待處理": 0,
-            "已通過": 29
+            "已通過": 28
           },
           "closed": false,
           "note": null
@@ -26809,9 +26680,9 @@
         {
           "date": "2026-12-12",
           "fields": {
-            "餘額": 7,
+            "餘額": 8,
             "待處理": 0,
-            "已通過": 21
+            "已通過": 20
           },
           "closed": false,
           "note": null
@@ -26829,9 +26700,9 @@
         {
           "date": "2026-12-14",
           "fields": {
-            "餘額": 23,
+            "餘額": 22,
             "待處理": 0,
-            "已通過": 5
+            "已通過": 6
           },
           "closed": false,
           "note": null
@@ -26849,9 +26720,9 @@
         {
           "date": "2026-12-16",
           "fields": {
-            "餘額": 13,
-            "待處理": 3,
-            "已通過": 12
+            "餘額": 14,
+            "待處理": 0,
+            "已通過": 14
           },
           "closed": false,
           "note": null
@@ -26859,9 +26730,9 @@
         {
           "date": "2026-12-17",
           "fields": {
-            "餘額": 25,
-            "待處理": 3,
-            "已通過": 0
+            "餘額": 26,
+            "待處理": 0,
+            "已通過": 2
           },
           "closed": false,
           "note": null
@@ -26870,8 +26741,8 @@
           "date": "2026-12-18",
           "fields": {
             "餘額": 0,
-            "待處理": 6,
-            "已通過": 22
+            "待處理": 5,
+            "已通過": 23
           },
           "closed": false,
           "note": null
@@ -26879,9 +26750,9 @@
         {
           "date": "2026-12-19",
           "fields": {
-            "餘額": 2,
+            "餘額": 0,
             "待處理": 3,
-            "已通過": 23
+            "已通過": 25
           },
           "closed": false,
           "note": null
@@ -26899,9 +26770,9 @@
         {
           "date": "2026-12-21",
           "fields": {
-            "餘額": 19,
+            "餘額": 18,
             "待處理": 0,
-            "已通過": 9
+            "已通過": 10
           },
           "closed": false,
           "note": null
@@ -26930,8 +26801,8 @@
           "date": "2026-12-24",
           "fields": {
             "餘額": 17,
-            "待處理": 2,
-            "已通過": 9
+            "待處理": 0,
+            "已通過": 11
           },
           "closed": false,
           "note": null
@@ -27024,9 +26895,9 @@
         {
           "date": "2026-12-10",
           "fields": {
-            "餘額": 13,
+            "餘額": 14,
             "待處理": 0,
-            "已通過": 1
+            "已通過": 0
           },
           "closed": false,
           "note": null
@@ -27105,8 +26976,8 @@
           "date": "2026-12-18",
           "fields": {
             "餘額": 13,
-            "待處理": 1,
-            "已通過": 0
+            "待處理": 0,
+            "已通過": 1
           },
           "closed": false,
           "note": null
@@ -27184,8 +27055,8 @@
         {
           "date": "2026-12-26",
           "fields": {
-            "餘額": 8,
-            "待處理": 0,
+            "餘額": 7,
+            "待處理": 1,
             "已通過": 6
           },
           "closed": false,
@@ -27269,9 +27140,9 @@
         {
           "date": "2026-12-11",
           "fields": {
-            "餘額": 13,
+            "餘額": 14,
             "待處理": 0,
-            "已通過": 1
+            "已通過": 0
           },
           "closed": false,
           "note": null
@@ -27279,9 +27150,9 @@
         {
           "date": "2026-12-12",
           "fields": {
-            "餘額": 11,
+            "餘額": 12,
             "待處理": 0,
-            "已通過": 3
+            "已通過": 2
           },
           "closed": false,
           "note": null
@@ -27350,8 +27221,8 @@
           "date": "2026-12-19",
           "fields": {
             "餘額": 12,
-            "待處理": 1,
-            "已通過": 1
+            "待處理": 0,
+            "已通過": 2
           },
           "closed": false,
           "note": null
@@ -27360,8 +27231,8 @@
           "date": "2026-12-20",
           "fields": {
             "餘額": 11,
-            "待處理": 1,
-            "已通過": 2
+            "待處理": 0,
+            "已通過": 3
           },
           "closed": false,
           "note": null
@@ -27370,8 +27241,8 @@
           "date": "2026-12-21",
           "fields": {
             "餘額": 11,
-            "待處理": 1,
-            "已通過": 2
+            "待處理": 0,
+            "已通過": 3
           },
           "closed": false,
           "note": null
@@ -27409,8 +27280,8 @@
         {
           "date": "2026-12-25",
           "fields": {
-            "餘額": 2,
-            "待處理": 0,
+            "餘額": 1,
+            "待處理": 1,
             "已通過": 12
           },
           "closed": false,
@@ -27504,9 +27375,9 @@
         {
           "date": "2026-12-11",
           "fields": {
-            "餘額": 1,
+            "餘額": 2,
             "待處理": 0,
-            "已通過": 11
+            "已通過": 10
           },
           "closed": false,
           "note": null
@@ -27594,8 +27465,8 @@
         {
           "date": "2026-12-20",
           "fields": {
-            "餘額": 7,
-            "待處理": 5,
+            "餘額": 12,
+            "待處理": 0,
             "已通過": 0
           },
           "closed": false,
@@ -27644,8 +27515,8 @@
         {
           "date": "2026-12-25",
           "fields": {
-            "餘額": 0,
-            "待處理": 3,
+            "餘額": 3,
+            "待處理": 0,
             "已通過": 9
           },
           "closed": false,
@@ -27749,9 +27620,9 @@
         {
           "date": "2026-12-12",
           "fields": {
-            "餘額": 1,
+            "餘額": 2,
             "待處理": 0,
-            "已通過": 11
+            "已通過": 10
           },
           "closed": false,
           "note": null
@@ -27839,8 +27710,8 @@
         {
           "date": "2026-12-21",
           "fields": {
-            "餘額": 7,
-            "待處理": 5,
+            "餘額": 12,
+            "待處理": 0,
             "已通過": 0
           },
           "closed": false,
@@ -27869,8 +27740,8 @@
         {
           "date": "2026-12-24",
           "fields": {
-            "餘額": 0,
-            "待處理": 4,
+            "餘額": 4,
+            "待處理": 0,
             "已通過": 8
           },
           "closed": false,
@@ -27994,9 +27865,9 @@
         {
           "date": "2026-12-13",
           "fields": {
-            "餘額": 1,
+            "餘額": 2,
             "待處理": 0,
-            "已通過": 11
+            "已通過": 10
           },
           "closed": false,
           "note": null
@@ -28084,8 +27955,8 @@
         {
           "date": "2026-12-22",
           "fields": {
-            "餘額": 7,
-            "待處理": 5,
+            "餘額": 12,
+            "待處理": 0,
             "已通過": 0
           },
           "closed": false,
@@ -28094,8 +27965,8 @@
         {
           "date": "2026-12-23",
           "fields": {
-            "餘額": 7,
-            "待處理": 5,
+            "餘額": 12,
+            "待處理": 0,
             "已通過": 0
           },
           "closed": false,
@@ -28530,8 +28401,8 @@
             "date": "2027-01-03",
             "fields": {
               "餘額": 31,
-              "待處理": 1,
-              "已通過": 2
+              "待處理": 0,
+              "已通過": 3
             },
             "closed": false,
             "note": null
@@ -28570,8 +28441,8 @@
             "date": "2027-01-07",
             "fields": {
               "餘額": 30,
-              "待處理": 4,
-              "已通過": 0
+              "待處理": 2,
+              "已通過": 2
             },
             "closed": false,
             "note": null
@@ -28825,8 +28696,8 @@
             "date": "2027-01-01",
             "fields": {
               "餘額": 1,
-              "待處理": 1,
-              "已通過": 6
+              "待處理": 0,
+              "已通過": 7
             },
             "closed": false,
             "note": null
@@ -29159,9 +29030,9 @@
           {
             "date": "2027-01-03",
             "fields": {
-              "餘額": 1,
-              "待處理": 5,
-              "已通過": 34
+              "餘額": 2,
+              "待處理": 1,
+              "已通過": 37
             },
             "closed": false,
             "note": null
@@ -29169,8 +29040,8 @@
           {
             "date": "2027-01-04",
             "fields": {
-              "餘額": 5,
-              "待處理": 2,
+              "餘額": 6,
+              "待處理": 1,
               "已通過": 33
             },
             "closed": false,
@@ -29180,8 +29051,8 @@
             "date": "2027-01-05",
             "fields": {
               "餘額": 29,
-              "待處理": 2,
-              "已通過": 9
+              "待處理": 0,
+              "已通過": 11
             },
             "closed": false,
             "note": null
@@ -29190,8 +29061,8 @@
             "date": "2027-01-06",
             "fields": {
               "餘額": 33,
-              "待處理": 5,
-              "已通過": 2
+              "待處理": 0,
+              "已通過": 7
             },
             "closed": false,
             "note": null
@@ -29220,8 +29091,8 @@
             "date": "2027-01-09",
             "fields": {
               "餘額": 0,
-              "待處理": 40,
-              "已通過": 0
+              "待處理": 36,
+              "已通過": 4
             },
             "closed": false,
             "note": null
@@ -29239,8 +29110,8 @@
           {
             "date": "2027-01-11",
             "fields": {
-              "餘額": 34,
-              "待處理": 6,
+              "餘額": 32,
+              "待處理": 8,
               "已通過": 0
             },
             "closed": false,
@@ -29744,8 +29615,8 @@
           {
             "date": "2027-01-30",
             "fields": {
-              "餘額": 59,
-              "待處理": 6,
+              "餘額": 61,
+              "待處理": 4,
               "已通過": 0
             },
             "closed": false,
@@ -29990,8 +29861,8 @@
             "date": "2027-01-23",
             "fields": {
               "餘額": 8,
-              "待處理": 2,
-              "已通過": 0
+              "待處理": 0,
+              "已通過": 2
             },
             "closed": false,
             "note": null
@@ -30000,8 +29871,8 @@
             "date": "2027-01-24",
             "fields": {
               "餘額": 8,
-              "待處理": 2,
-              "已通過": 0
+              "待處理": 0,
+              "已通過": 2
             },
             "closed": false,
             "note": null
@@ -30165,8 +30036,8 @@
             "date": "2027-01-09",
             "fields": {
               "餘額": 21,
-              "待處理": 3,
-              "已通過": 14
+              "待處理": 0,
+              "已通過": 17
             },
             "closed": false,
             "note": null
@@ -30175,8 +30046,8 @@
             "date": "2027-01-10",
             "fields": {
               "餘額": 24,
-              "待處理": 3,
-              "已通過": 11
+              "待處理": 0,
+              "已通過": 14
             },
             "closed": false,
             "note": null
@@ -30185,8 +30056,8 @@
             "date": "2027-01-11",
             "fields": {
               "餘額": 30,
-              "待處理": 3,
-              "已通過": 5
+              "待處理": 0,
+              "已通過": 8
             },
             "closed": false,
             "note": null
@@ -30225,8 +30096,8 @@
             "date": "2027-01-15",
             "fields": {
               "餘額": 34,
-              "待處理": 2,
-              "已通過": 2
+              "待處理": 0,
+              "已通過": 4
             },
             "closed": false,
             "note": null
@@ -30235,8 +30106,8 @@
             "date": "2027-01-16",
             "fields": {
               "餘額": 32,
-              "待處理": 2,
-              "已通過": 4
+              "待處理": 0,
+              "已通過": 6
             },
             "closed": false,
             "note": null
@@ -30305,8 +30176,8 @@
             "date": "2027-01-23",
             "fields": {
               "餘額": 27,
-              "待處理": 11,
-              "已通過": 0
+              "待處理": 8,
+              "已通過": 3
             },
             "closed": false,
             "note": null
@@ -30315,8 +30186,8 @@
             "date": "2027-01-24",
             "fields": {
               "餘額": 33,
-              "待處理": 5,
-              "已通過": 0
+              "待處理": 2,
+              "已通過": 3
             },
             "closed": false,
             "note": null
@@ -30325,8 +30196,8 @@
             "date": "2027-01-25",
             "fields": {
               "餘額": 34,
-              "待處理": 4,
-              "已通過": 0
+              "待處理": 1,
+              "已通過": 3
             },
             "closed": false,
             "note": null
@@ -30375,8 +30246,8 @@
             "date": "2027-01-30",
             "fields": {
               "餘額": 28,
-              "待處理": 10,
-              "已通過": 0
+              "待處理": 9,
+              "已通過": 1
             },
             "closed": false,
             "note": null
@@ -30384,8 +30255,8 @@
           {
             "date": "2027-01-31",
             "fields": {
-              "餘額": 33,
-              "待處理": 5,
+              "餘額": 35,
+              "待處理": 3,
               "已通過": 0
             },
             "closed": false,
@@ -30410,8 +30281,8 @@
             "date": "2027-01-02",
             "fields": {
               "餘額": 3,
-              "待處理": 6,
-              "已通過": 5
+              "待處理": 0,
+              "已通過": 11
             },
             "closed": false,
             "note": null
@@ -30785,8 +30656,8 @@
             "date": "2027-01-08",
             "fields": {
               "餘額": 23,
-              "待處理": 1,
-              "已通過": 4
+              "待處理": 0,
+              "已通過": 5
             },
             "closed": false,
             "note": null
@@ -30795,8 +30666,8 @@
             "date": "2027-01-09",
             "fields": {
               "餘額": 10,
-              "待處理": 9,
-              "已通過": 9
+              "待處理": 3,
+              "已通過": 15
             },
             "closed": false,
             "note": null
@@ -30934,8 +30805,8 @@
           {
             "date": "2027-01-23",
             "fields": {
-              "餘額": 15,
-              "待處理": 13,
+              "餘額": 17,
+              "待處理": 11,
               "已通過": 0
             },
             "closed": false,
@@ -31004,8 +30875,8 @@
           {
             "date": "2027-01-30",
             "fields": {
-              "餘額": 18,
-              "待處理": 10,
+              "餘額": 16,
+              "待處理": 12,
               "已通過": 0
             },
             "closed": false,
@@ -31670,8 +31541,8 @@
             "date": "2027-01-02",
             "fields": {
               "餘額": 1,
-              "待處理": 3,
-              "已通過": 8
+              "待處理": 1,
+              "已通過": 10
             },
             "closed": false,
             "note": null
@@ -31995,8 +31866,8 @@
             "date": "2027-01-03",
             "fields": {
               "餘額": 5,
-              "待處理": 1,
-              "已通過": 6
+              "待處理": 0,
+              "已通過": 7
             },
             "closed": false,
             "note": null
@@ -32320,8 +32191,8 @@
             "date": "2027-01-04",
             "fields": {
               "餘額": 5,
-              "待處理": 1,
-              "已通過": 6
+              "待處理": 0,
+              "已通過": 7
             },
             "closed": false,
             "note": null
@@ -32607,11 +32478,11 @@
         {
           "date": "2026-12-14",
           "fields": {
-            "餘額": 6,
+            "餘額": 9,
             "待處理": 0,
             "補件": 0,
-            "已通過": 18,
-            "待系統排定": 0,
+            "已通過": 15,
+            "待系統排定": 1,
             "宿營地不足候補": 0
           },
           "closed": false,
@@ -32620,10 +32491,10 @@
         {
           "date": "2026-12-15",
           "fields": {
-            "餘額": 7,
+            "餘額": 13,
             "待處理": 0,
             "補件": 0,
-            "已通過": 17,
+            "已通過": 11,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -32634,9 +32505,9 @@
           "date": "2026-12-16",
           "fields": {
             "餘額": 16,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 7,
+            "已通過": 8,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -32646,10 +32517,10 @@
         {
           "date": "2026-12-17",
           "fields": {
-            "餘額": 0,
+            "餘額": 4,
             "待處理": 0,
             "補件": 0,
-            "已通過": 24,
+            "已通過": 20,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -32685,10 +32556,10 @@
         {
           "date": "2026-12-20",
           "fields": {
-            "餘額": 1,
+            "餘額": 2,
             "待處理": 0,
             "補件": 0,
-            "已通過": 23,
+            "已通過": 22,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -32755,7 +32626,7 @@
             "補件": 0,
             "已通過": 24,
             "待系統排定": 0,
-            "宿營地不足候補": 39
+            "宿營地不足候補": 37
           },
           "closed": false,
           "note": null
@@ -32768,7 +32639,7 @@
             "補件": 0,
             "已通過": 24,
             "待系統排定": 0,
-            "宿營地不足候補": 44
+            "宿營地不足候補": 42
           },
           "closed": false,
           "note": null
@@ -32860,11 +32731,11 @@
         {
           "date": "2026-12-15",
           "fields": {
-            "餘額": 86,
+            "餘額": 88,
             "待處理": 0,
             "補件": 0,
-            "已通過": 20,
-            "待系統排定": 0,
+            "已通過": 18,
+            "待系統排定": 1,
             "宿營地不足候補": 0,
             "外籍提前(": 0
           },
@@ -32874,10 +32745,10 @@
         {
           "date": "2026-12-16",
           "fields": {
-            "餘額": 71,
-            "待處理": 1,
-            "補件": 0,
-            "已通過": 34,
+            "餘額": 75,
+            "待處理": 0,
+            "補件": 1,
+            "已通過": 30,
             "待系統排定": 0,
             "宿營地不足候補": 0,
             "外籍提前(": 0
@@ -32888,11 +32759,11 @@
         {
           "date": "2026-12-17",
           "fields": {
-            "餘額": 74,
+            "餘額": 75,
             "待處理": 0,
             "補件": 0,
-            "已通過": 32,
-            "待系統排定": 0,
+            "已通過": 31,
+            "待系統排定": 1,
             "宿營地不足候補": 0,
             "外籍提前(": 0
           },
@@ -32902,10 +32773,10 @@
         {
           "date": "2026-12-18",
           "fields": {
-            "餘額": 65,
+            "餘額": 66,
             "待處理": 0,
             "補件": 0,
-            "已通過": 41,
+            "已通過": 40,
             "待系統排定": 0,
             "宿營地不足候補": 8
           },
@@ -32984,10 +32855,10 @@
         {
           "date": "2026-12-24",
           "fields": {
-            "餘額": 56,
+            "餘額": 58,
             "待處理": 0,
             "補件": 0,
-            "已通過": 50,
+            "已通過": 48,
             "待系統排定": 0,
             "宿營地不足候補": 4,
             "外籍提前(": 0
@@ -32998,10 +32869,10 @@
         {
           "date": "2026-12-25",
           "fields": {
-            "餘額": 14,
+            "餘額": 16,
             "待處理": 0,
             "補件": 0,
-            "已通過": 92,
+            "已通過": 90,
             "待系統排定": 0,
             "宿營地不足候補": 9
           },
@@ -33012,9 +32883,9 @@
           "date": "2026-12-26",
           "fields": {
             "餘額": 0,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 105,
+            "已通過": 106,
             "待系統排定": 0,
             "宿營地不足候補": 9
           },
@@ -33053,10 +32924,10 @@
           "date": "2026-12-29",
           "fields": {
             "餘額": 67,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 38,
-            "待系統排定": 0,
+            "已通過": 39,
+            "待系統排定": 2,
             "宿營地不足候補": 0,
             "外籍提前(": 0
           },
@@ -33066,10 +32937,10 @@
         {
           "date": "2026-12-30",
           "fields": {
-            "餘額": 69,
+            "餘額": 70,
             "待處理": 0,
             "補件": 0,
-            "已通過": 37,
+            "已通過": 36,
             "待系統排定": 0,
             "宿營地不足候補": 0,
             "外籍提前(": 0
@@ -33084,7 +32955,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 50,
-            "待系統排定": 0,
+            "待系統排定": 4,
             "宿營地不足候補": 3,
             "外籍提前(": 0
           },
@@ -33256,9 +33127,9 @@
           "date": "2026-12-26",
           "fields": {
             "餘額": 13,
-            "待處理": 8,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 9,
+            "已通過": 17,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -33270,8 +33141,8 @@
           "fields": {
             "餘額": 26,
             "待處理": 0,
-            "補件": 1,
-            "已通過": 3,
+            "補件": 0,
+            "已通過": 4,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -33477,10 +33348,10 @@
         {
           "date": "2026-12-16",
           "fields": {
-            "餘額": 11,
+            "餘額": 12,
             "待處理": 0,
             "補件": 0,
-            "已通過": 1,
+            "已通過": 0,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -33490,10 +33361,10 @@
         {
           "date": "2026-12-17",
           "fields": {
-            "餘額": 10,
+            "餘額": 11,
             "待處理": 0,
             "補件": 0,
-            "已通過": 2,
+            "已通過": 1,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -33516,11 +33387,11 @@
         {
           "date": "2026-12-19",
           "fields": {
-            "餘額": 0,
+            "餘額": 1,
             "待處理": 0,
             "補件": 0,
-            "已通過": 12,
-            "待系統排定": 0,
+            "已通過": 11,
+            "待系統排定": 1,
             "宿營地不足候補": 7
           },
           "closed": false,
@@ -33660,10 +33531,10 @@
           "date": "2026-12-30",
           "fields": {
             "餘額": 4,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 7,
-            "待系統排定": 0,
+            "已通過": 8,
+            "待系統排定": 2,
             "宿營地不足候補": 0
           },
           "closed": false,
@@ -33672,10 +33543,10 @@
         {
           "date": "2026-12-31",
           "fields": {
-            "餘額": 0,
+            "餘額": 1,
             "待處理": 0,
             "補件": 0,
-            "已通過": 12,
+            "已通過": 11,
             "待系統排定": 0,
             "宿營地不足候補": 1
           },
@@ -33742,10 +33613,10 @@
         {
           "date": "2026-12-18",
           "fields": {
-            "餘額": 8,
+            "餘額": 12,
             "待處理": 0,
             "補件": 0,
-            "已通過": 12,
+            "已通過": 8,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -33912,9 +33783,9 @@
           "date": "2026-12-31",
           "fields": {
             "餘額": 16,
-            "待處理": 2,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 2,
+            "已通過": 4,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -33933,7 +33804,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 8,
-            "待系統排定": 0,
+            "待系統排定": 3,
             "宿營地不足候補": 0
           },
           "closed": false,
@@ -33956,9 +33827,9 @@
           "date": "2026-12-16",
           "fields": {
             "餘額": 10,
-            "待處理": 2,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 7,
+            "已通過": 9,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -33998,7 +33869,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 18,
-            "待系統排定": 0,
+            "待系統排定": 1,
             "宿營地不足候補": 17
           },
           "closed": false,
@@ -34324,11 +34195,11 @@
         {
           "date": "2026-12-26",
           "fields": {
-            "餘額": 0,
+            "餘額": 1,
             "待處理": 0,
             "補件": 0,
-            "已通過": 8,
-            "待系統排定": 0,
+            "已通過": 7,
+            "待系統排定": 1,
             "宿營地不足候補": 8
           },
           "closed": false,
@@ -34421,9 +34292,9 @@
           "date": "2026-12-15",
           "fields": {
             "餘額": 26,
-            "待處理": 2,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 6,
+            "已通過": 8,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -34434,9 +34305,9 @@
           "date": "2026-12-16",
           "fields": {
             "餘額": 19,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 14,
+            "已通過": 15,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -34447,8 +34318,8 @@
           "date": "2026-12-17",
           "fields": {
             "餘額": 29,
-            "待處理": 1,
-            "補件": 0,
+            "待處理": 0,
+            "補件": 1,
             "已通過": 4,
             "待系統排定": 0,
             "宿營地不足候補": 0
@@ -34463,7 +34334,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 10,
-            "待系統排定": 0,
+            "待系統排定": 1,
             "宿營地不足候補": 3
           },
           "closed": false,
@@ -34472,10 +34343,10 @@
         {
           "date": "2026-12-19",
           "fields": {
-            "餘額": 0,
-            "待處理": 2,
-            "補件": 4,
-            "已通過": 28,
+            "餘額": 4,
+            "待處理": 0,
+            "補件": 0,
+            "已通過": 30,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -34486,9 +34357,9 @@
           "date": "2026-12-20",
           "fields": {
             "餘額": 20,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 13,
+            "已通過": 14,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -34790,8 +34661,8 @@
           "date": "2026-12-25",
           "fields": {
             "餘額": 4,
-            "待處理": 1,
-            "補件": 0,
+            "待處理": 0,
+            "補件": 1,
             "已通過": 15,
             "待系統排定": 0,
             "宿營地不足候補": 0
@@ -34803,8 +34674,8 @@
           "date": "2026-12-26",
           "fields": {
             "餘額": 0,
-            "待處理": 1,
-            "補件": 0,
+            "待處理": 0,
+            "補件": 1,
             "已通過": 19,
             "待系統排定": 0,
             "宿營地不足候補": 10
@@ -35029,9 +34900,9 @@
           "date": "2026-12-25",
           "fields": {
             "餘額": 17,
-            "待處理": 2,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 11,
+            "已通過": 13,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -35142,7 +35013,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 4,
-            "待系統排定": 0,
+            "待系統排定": 1,
             "宿營地不足候補": 0,
             "外籍提前(": 0
           },
@@ -35166,10 +35037,10 @@
         {
           "date": "2026-12-17",
           "fields": {
-            "餘額": 49,
+            "餘額": 52,
             "待處理": 0,
-            "補件": 2,
-            "已通過": 19,
+            "補件": 0,
+            "已通過": 18,
             "待系統排定": 0,
             "宿營地不足候補": 0,
             "外籍提前(": 0
@@ -35180,10 +35051,10 @@
         {
           "date": "2026-12-18",
           "fields": {
-            "餘額": 12,
+            "餘額": 13,
             "待處理": 0,
             "補件": 0,
-            "已通過": 58,
+            "已通過": 57,
             "待系統排定": 0,
             "宿營地不足候補": 2
           },
@@ -35249,9 +35120,9 @@
           "date": "2026-12-23",
           "fields": {
             "餘額": 63,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 6,
+            "已通過": 7,
             "待系統排定": 0,
             "宿營地不足候補": 0,
             "外籍提前(": 0
@@ -35263,9 +35134,9 @@
           "date": "2026-12-24",
           "fields": {
             "餘額": 55,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 14,
+            "已通過": 15,
             "待系統排定": 0,
             "宿營地不足候補": 2,
             "外籍提前(": 0
@@ -35682,9 +35553,9 @@
           "date": "2026-12-19",
           "fields": {
             "餘額": 5,
-            "待處理": 7,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 0,
+            "已通過": 7,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -35855,8 +35726,8 @@
         {
           "date": "2026-12-14",
           "fields": {
-            "餘額": 6,
-            "待處理": 1,
+            "餘額": 7,
+            "待處理": 0,
             "補件": 0,
             "已通過": 8,
             "待系統排定": 0,
@@ -35972,9 +35843,9 @@
         {
           "date": "2026-12-23",
           "fields": {
-            "餘額": 12,
+            "餘額": 15,
             "待處理": 0,
-            "補件": 3,
+            "補件": 0,
             "已通過": 0,
             "待系統排定": 0,
             "宿營地不足候補": 0
@@ -36572,11 +36443,11 @@
         {
           "date": "2026-12-14",
           "fields": {
-            "餘額": 1,
+            "餘額": 3,
             "待處理": 0,
             "補件": 0,
-            "已通過": 14,
-            "待系統排定": 0,
+            "已通過": 12,
+            "待系統排定": 1,
             "宿營地不足候補": 0
           },
           "closed": false,
@@ -36589,7 +36460,7 @@
             "待處理": 0,
             "補件": 0,
             "已通過": 6,
-            "待系統排定": 0,
+            "待系統排定": 1,
             "宿營地不足候補": 0
           },
           "closed": false,
@@ -36877,9 +36748,9 @@
           "date": "2026-12-19",
           "fields": {
             "餘額": 0,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 24,
+            "已通過": 25,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -37303,9 +37174,9 @@
           "date": "2026-12-15",
           "fields": {
             "餘額": 20,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 3,
+            "已通過": 4,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -37433,9 +37304,9 @@
           "date": "2026-12-25",
           "fields": {
             "餘額": 4,
-            "待處理": 7,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 13,
+            "已通過": 20,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -37446,9 +37317,9 @@
           "date": "2026-12-26",
           "fields": {
             "餘額": 0,
-            "待處理": 7,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 17,
+            "已通過": 24,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -37529,9 +37400,9 @@
           "date": "2026-12-14",
           "fields": {
             "餘額": 23,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 0,
+            "已通過": 1,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -38007,9 +37878,9 @@
           "date": "2026-12-14",
           "fields": {
             "餘額": 23,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 0,
+            "已通過": 1,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -38945,9 +38816,9 @@
           "date": "2026-12-31",
           "fields": {
             "餘額": 12,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 11,
+            "已通過": 12,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -38976,9 +38847,9 @@
           "date": "2026-12-15",
           "fields": {
             "餘額": 11,
-            "待處理": 1,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 0,
+            "已通過": 1,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -39215,8 +39086,8 @@
           "date": "2026-12-15",
           "fields": {
             "餘額": 24,
-            "待處理": 1,
-            "補件": 0,
+            "待處理": 0,
+            "補件": 1,
             "已通過": 0,
             "待系統排定": 0,
             "宿營地不足候補": 0
@@ -39253,11 +39124,11 @@
         {
           "date": "2026-12-18",
           "fields": {
-            "餘額": 4,
-            "待處理": 2,
+            "餘額": 7,
+            "待處理": 0,
             "補件": 0,
-            "已通過": 19,
-            "待系統排定": 0,
+            "已通過": 18,
+            "待系統排定": 1,
             "宿營地不足候補": 0
           },
           "closed": false,
@@ -39598,8 +39469,8 @@
           "fields": {
             "餘額": 13,
             "待處理": 0,
-            "補件": 1,
-            "已通過": 10,
+            "補件": 0,
+            "已通過": 11,
             "待系統排定": 0,
             "宿營地不足候補": 0
           },
@@ -39680,8 +39551,8 @@
           "date": "2026-12-14",
           "fields": {
             "餘額": 14,
-            "待處理": 1,
-            "補件": 0,
+            "待處理": 0,
+            "補件": 1,
             "已通過": 0,
             "待系統排定": 0,
             "宿營地不足候補": 0
@@ -39732,8 +39603,8 @@
           "date": "2026-12-18",
           "fields": {
             "餘額": 11,
-            "待處理": 1,
-            "補件": 0,
+            "待處理": 0,
+            "補件": 1,
             "已通過": 3,
             "待系統排定": 0,
             "宿營地不足候補": 0
@@ -40927,8 +40798,8 @@
             "date": "2027-01-23",
             "fields": {
               "餘額": 10,
-              "待處理": 2,
-              "補件": 0,
+              "待處理": 0,
+              "補件": 2,
               "已通過": 12,
               "待系統排定": 0,
               "宿營地不足候補": 0
@@ -41159,8 +41030,8 @@
             "fields": {
               "餘額": 90,
               "待處理": 0,
-              "補件": 8,
-              "已通過": 8,
+              "補件": 4,
+              "已通過": 12,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -41340,7 +41211,7 @@
               "待處理": 0,
               "補件": 0,
               "已通過": 18,
-              "待系統排定": 0,
+              "待系統排定": 2,
               "宿營地不足候補": 0
             },
             "closed": false,
@@ -41436,7 +41307,7 @@
               "待處理": 0,
               "補件": 0,
               "已通過": 15,
-              "待系統排定": 0,
+              "待系統排定": 8,
               "宿營地不足候補": 0
             },
             "closed": false,
@@ -41445,10 +41316,10 @@
           {
             "date": "2027-01-30",
             "fields": {
-              "餘額": 73,
+              "餘額": 79,
               "待處理": 0,
               "補件": 0,
-              "已通過": 33,
+              "已通過": 27,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -43000,7 +42871,7 @@
               "待處理": 0,
               "補件": 0,
               "已通過": 15,
-              "待系統排定": 0,
+              "待系統排定": 4,
               "宿營地不足候補": 0
             },
             "closed": false,
@@ -43088,9 +42959,9 @@
             "date": "2027-01-16",
             "fields": {
               "餘額": 8,
-              "待處理": 2,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 9,
+              "已通過": 11,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -43302,8 +43173,8 @@
             "fields": {
               "餘額": 5,
               "待處理": 0,
-              "補件": 1,
-              "已通過": 2,
+              "補件": 0,
+              "已通過": 3,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -43408,7 +43279,7 @@
               "待處理": 0,
               "補件": 0,
               "已通過": 0,
-              "待系統排定": 0,
+              "待系統排定": 3,
               "宿營地不足候補": 0
             },
             "closed": false,
@@ -43812,10 +43683,10 @@
           {
             "date": "2027-01-09",
             "fields": {
-              "餘額": 18,
-              "待處理": 5,
+              "餘額": 22,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 11,
+              "已通過": 12,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -44131,8 +44002,8 @@
             "fields": {
               "餘額": 19,
               "待處理": 0,
-              "補件": 1,
-              "已通過": 0,
+              "補件": 0,
+              "已通過": 1,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -44525,9 +44396,9 @@
             "date": "2027-01-01",
             "fields": {
               "餘額": 28,
-              "待處理": 1,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 1,
+              "已通過": 2,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -44630,8 +44501,8 @@
             "fields": {
               "餘額": 29,
               "待處理": 0,
-              "補件": 1,
-              "已通過": 0,
+              "補件": 0,
+              "已通過": 1,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -44643,8 +44514,8 @@
             "fields": {
               "餘額": 29,
               "待處理": 0,
-              "補件": 1,
-              "已通過": 0,
+              "補件": 0,
+              "已通過": 1,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -44933,8 +44804,8 @@
             "date": "2027-01-01",
             "fields": {
               "餘額": 0,
-              "待處理": 5,
-              "補件": 0,
+              "待處理": 4,
+              "補件": 1,
               "已通過": 65,
               "待系統排定": 0,
               "宿營地不足候補": 29
@@ -44946,8 +44817,8 @@
             "date": "2027-01-02",
             "fields": {
               "餘額": 3,
-              "待處理": 6,
-              "補件": 0,
+              "待處理": 5,
+              "補件": 1,
               "已通過": 61,
               "待系統排定": 0,
               "宿營地不足候補": 23
@@ -45221,9 +45092,9 @@
             "date": "2027-01-22",
             "fields": {
               "餘額": 56,
-              "待處理": 8,
+              "待處理": 5,
               "補件": 0,
-              "已通過": 6,
+              "已通過": 9,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -45234,9 +45105,9 @@
             "date": "2027-01-23",
             "fields": {
               "餘額": 56,
-              "待處理": 8,
+              "待處理": 5,
               "補件": 0,
-              "已通過": 6,
+              "已通過": 9,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -45362,9 +45233,9 @@
             "date": "2027-01-01",
             "fields": {
               "餘額": 9,
-              "待處理": 3,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 0,
+              "已通過": 3,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -45375,9 +45246,9 @@
             "date": "2027-01-02",
             "fields": {
               "餘額": 9,
-              "待處理": 3,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 0,
+              "已通過": 3,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -46282,9 +46153,9 @@
             "date": "2027-01-09",
             "fields": {
               "餘額": 12,
-              "待處理": 2,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 1,
+              "已通過": 3,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -46467,7 +46338,7 @@
               "待處理": 0,
               "補件": 0,
               "已通過": 7,
-              "待系統排定": 0,
+              "待系統排定": 8,
               "宿營地不足候補": 0
             },
             "closed": false,
@@ -46690,9 +46561,9 @@
             "date": "2027-01-09",
             "fields": {
               "餘額": 12,
-              "待處理": 1,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 0,
+              "已通過": 1,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -47444,7 +47315,7 @@
               "待處理": 0,
               "補件": 0,
               "已通過": 0,
-              "待系統排定": 0,
+              "待系統排定": 1,
               "宿營地不足候補": 0
             },
             "closed": false,
@@ -47457,7 +47328,7 @@
               "待處理": 0,
               "補件": 0,
               "已通過": 8,
-              "待系統排定": 0,
+              "待系統排定": 1,
               "宿營地不足候補": 0
             },
             "closed": false,
@@ -48639,9 +48510,9 @@
             "date": "2027-01-02",
             "fields": {
               "餘額": 12,
-              "待處理": 1,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 11,
+              "已通過": 12,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -48652,9 +48523,9 @@
             "date": "2027-01-03",
             "fields": {
               "餘額": 9,
-              "待處理": 2,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 13,
+              "已通過": 15,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -49047,9 +48918,9 @@
             "date": "2027-01-02",
             "fields": {
               "餘額": 7,
-              "待處理": 2,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 15,
+              "已通過": 17,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -49442,9 +49313,9 @@
             "date": "2027-01-01",
             "fields": {
               "餘額": 12,
-              "待處理": 1,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 11,
+              "已通過": 12,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -50258,9 +50129,9 @@
             "date": "2027-01-01",
             "fields": {
               "餘額": 9,
-              "待處理": 2,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 13,
+              "已通過": 15,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -52020,9 +51891,9 @@
             "date": "2027-01-11",
             "fields": {
               "餘額": 20,
-              "待處理": 5,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 0,
+              "已通過": 5,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
@@ -52415,9 +52286,9 @@
             "date": "2027-01-10",
             "fields": {
               "餘額": 19,
-              "待處理": 5,
+              "待處理": 0,
               "補件": 0,
-              "已通過": 0,
+              "已通過": 5,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
