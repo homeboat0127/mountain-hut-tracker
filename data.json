@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 00:43",
+  "updated_at": "2026-12-27 10:08",
   "closures": [
     {
       "start": "2026-12-26",
@@ -1154,7 +1154,7 @@
             "status": "餘額",
             "bed_avail": 2,
             "tent_avail": 0,
-            "queue": 0,
+            "queue": 1,
             "reviewing": 9,
             "approved": 125,
             "total_bed_used": 134,
@@ -1380,12 +1380,12 @@
           {
             "date": "2027-01-20",
             "status": "餘額",
-            "bed_avail": 81,
+            "bed_avail": 82,
             "tent_avail": 0,
             "queue": 0,
-            "reviewing": 40,
+            "reviewing": 39,
             "approved": 15,
-            "total_bed_used": 55,
+            "total_bed_used": 54,
             "total_tent_used": 0,
             "note": null
           },
@@ -11513,7 +11513,7 @@
             "items": [
               {
                 "label": "天池山莊床位",
-                "remaining": 18,
+                "remaining": 20,
                 "applications": 74
               },
               {
@@ -11523,7 +11523,7 @@
               },
               {
                 "label": "天池營地帳篷3*3(建議6人)",
-                "remaining": 4,
+                "remaining": 5,
                 "applications": 0
               }
             ]
@@ -11954,7 +11954,7 @@
               {
                 "label": "天池山莊床位",
                 "remaining": 3,
-                "applications": 344
+                "applications": 284
               },
               {
                 "label": "天池營地帳篷4*4(建議8人)",
@@ -12148,8 +12148,8 @@
             "items": [
               {
                 "label": "向陽山屋床位",
-                "remaining": 46,
-                "applications": 60
+                "remaining": 48,
+                "applications": 58
               }
             ]
           },
@@ -12453,8 +12453,8 @@
             "items": [
               {
                 "label": "嘉明湖山屋床位",
-                "remaining": 5,
-                "applications": 272
+                "remaining": 7,
+                "applications": 270
               },
               {
                 "label": "嘉明湖營地營地",
@@ -12924,7 +12924,7 @@
               {
                 "label": "檜谷山莊",
                 "remaining": 3,
-                "applications": 325
+                "applications": 327
               },
               {
                 "label": "檜谷山莊周圍營地四人帳篷",
@@ -12953,7 +12953,7 @@
             "items": [
               {
                 "label": "檜谷山莊",
-                "remaining": 17,
+                "remaining": 24,
                 "applications": 33
               },
               {
@@ -12968,7 +12968,7 @@
             "items": [
               {
                 "label": "檜谷山莊",
-                "remaining": 20,
+                "remaining": 27,
                 "applications": 25
               },
               {
@@ -13569,9 +13569,9 @@
         {
           "date": "2026-12-28",
           "fields": {
-            "餘額": 1,
+            "餘額": 3,
             "待處理": 0,
-            "已通過": 39
+            "已通過": 37
           },
           "closed": false,
           "note": null
@@ -16159,8 +16159,8 @@
           {
             "date": "2027-01-11",
             "fields": {
-              "餘額": 29,
-              "待處理": 0,
+              "餘額": 28,
+              "待處理": 1,
               "已通過": 9
             },
             "closed": false,
@@ -16819,8 +16819,8 @@
           {
             "date": "2027-01-14",
             "fields": {
-              "餘額": 23,
-              "待處理": 0,
+              "餘額": 21,
+              "待處理": 2,
               "已通過": 5
             },
             "closed": false,
@@ -16829,8 +16829,8 @@
           {
             "date": "2027-01-15",
             "fields": {
-              "餘額": 10,
-              "待處理": 0,
+              "餘額": 8,
+              "待處理": 2,
               "已通過": 18
             },
             "closed": false,
@@ -19134,7 +19134,7 @@
               "待處理": 2,
               "補件": 0,
               "已通過": 64,
-              "待系統排定": 0,
+              "待系統排定": 2,
               "宿營地不足候補": 0
             },
             "closed": false,
@@ -19147,7 +19147,7 @@
               "待處理": 6,
               "補件": 0,
               "已通過": 49,
-              "待系統排定": 0,
+              "待系統排定": 2,
               "宿營地不足候補": 0
             },
             "closed": false,
@@ -22605,10 +22605,10 @@
           {
             "date": "2027-01-01",
             "fields": {
-              "餘額": 28,
+              "餘額": 29,
               "待處理": 0,
               "補件": 0,
-              "已通過": 2,
+              "已通過": 1,
               "待系統排定": 0,
               "宿營地不足候補": 0
             },
